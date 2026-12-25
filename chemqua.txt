@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Chém quả, chụm bóng Hóa học 11</title><script>(function(){var u=new URLSearchParams(location.search),id=u.get("de"),w=u.get("w"),ok;window.__DE=null;ok=w&&/^https:\/\/script\.google\.com\/[\w\/.-]+\/exec$/.test(w);window.__W=ok?w:"";window.__DEP=(id&&ok)?fetch(w+"?api=de&id="+encodeURIComponent(id)).then(function(r){return r.json()}).then(function(o){window.__DE=o&&o.q&&o.q.length?o:null}).catch(function(){}):Promise.resolve()})();</script>
+<meta name="claude:search" content="Game Hóa học 11 chương Hydrocarbon điều khiển bằng tay qua camera: dùng ngón trỏ chém trái cây mang đáp án đúng, hoặc chụm ngón cái và ngón trỏ để bóp bong bóng đúng. Bộ câu hỏi alkane, alkene, alkyne, arene, nhận biết, tên gọi và công thức, tự soạn. Bảng xếp hạng có bục ba hạng đầu, chơi được bằng cảm ứng. Tổ Hóa học THPT Võ Minh Đức.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#250a1c);--ink:light-dark(#2e0a20,#ffeef5);--soft:light-dark(#7a4b64,#d3a5bb);--line:light-dark(#e7cfda,#5a2c46);--pink:#cc0f60;--mango:#ffc21c;--aqua:#27bccd;--plum:#2e0a20}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:"Dela Gothic One","Be Vietnam Pro",sans-serif;font-weight:400;line-height:1.12;margin:0;text-wrap:balance}
+p{margin:0}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;min-height:44px;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn{border-radius:14px;padding:12px 20px;font-weight:800;background:transparent;box-shadow:inset 0 0 0 2px var(--line)}
+.btn.main{background:var(--pink);color:#fff;box-shadow:none}
+.btn:disabled{opacity:.6;cursor:default}
+dialog{border:0;padding:0;color:var(--ink);background:var(--bg);width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border-radius:24px;overflow:hidden}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:rgba(46,10,32,.72)}
+.body{overflow-y:auto;padding:20px 20px 8px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;padding:14px 20px 18px}
+.acts .btn{flex:1 1 150px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+#bxhB{position:fixed;left:10px;bottom:10px;z-index:2147483000;font:600 14px system-ui,sans-serif;padding:9px 14px;border-radius:999px;border:0;background:#f5b301;color:#3a2600;box-shadow:0 3px 12px rgba(0,0,0,.25);cursor:pointer}
+#bxhD{border:0;border-radius:16px;padding:0;width:min(560px,94vw);max-height:88vh;font:15px/1.45 system-ui,sans-serif;color:#1b2330;background:#fff;box-shadow:0 18px 60px rgba(0,0,0,.4)}
+#bxhD::backdrop{background:rgba(10,15,30,.55)}
+#bxhD .bh{display:flex;align-items:center;gap:8px;padding:14px 16px;background:linear-gradient(120deg,#f5b301,#ff7a00);color:#2b1700}
+#bxhD .bh h2{margin:0;font-size:18px;flex:1}#bxhD .bh button{border:0;background:rgba(255,255,255,.6);border-radius:8px;padding:5px 10px;font:600 14px system-ui;cursor:pointer}
+#bxhD .bb{padding:14px 16px;overflow:auto;max-height:calc(88vh - 60px)}
+#bxhD .sc{font-size:17px;margin:0 0 8px}#bxhD .sc b{font-size:26px;color:#c25400}
+#bxhD .f{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-end;margin:6px 0 12px}#bxhD label{display:flex;flex-direction:column;font-size:13px;color:#4a5568;gap:3px}
+#bxhD input{font:15px system-ui;padding:8px 10px;border:1px solid #c9d2de;border-radius:8px;min-width:0}#bxhD .f .n{flex:1 1 200px}#bxhD .f .l{width:90px}
+#bxhD .go{border:0;border-radius:8px;padding:9px 16px;background:#1f6feb;color:#fff;font:600 15px system-ui;cursor:pointer}#bxhD .go:disabled{opacity:.6}
+#bxhD .m{margin:6px 0;color:#2c7a3f;font-weight:600}#bxhD .m.e{color:#c0262d}
+#bxhD table{width:100%;border-collapse:collapse;font-size:14px}#bxhD th,#bxhD td{padding:6px 8px;border-bottom:1px solid #e6eaf0;text-align:left}#bxhD th{color:#5b6576;font-weight:600}
+#bxhD td.r,#bxhD th.r{text-align:right}#bxhD tr.me td{background:#fff4cc;font-weight:700}#bxhD .k{display:inline-block;min-width:26px;text-align:center;border-radius:999px;font-weight:700}
+#bxhD tr:nth-child(2) .k{background:#ffd75e}#bxhD tr:nth-child(3) .k{background:#d8dee8}#bxhD tr:nth-child(4) .k{background:#f0c39a}
+</style></head>
+<body>
+
+<main id="home">
+<style>
+#home{min-height:100%;display:grid;grid-template-rows:auto 1fr auto}
+.top{background:var(--pink);color:#fff;display:flex;align-items:center;gap:12px;padding:12px max(16px,4vw);flex-wrap:wrap}
+.top h1{flex:1 1 160px;font-size:clamp(24px,5vw,38px)}
+.cup{display:flex;align-items:center;gap:8px;background:#fff;color:var(--plum);border-radius:12px;font-weight:800;padding:0 14px}
+.cup svg{width:22px;height:22px;fill:none;stroke:var(--pink);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.top>*{--claude-color:#fff;--claude-background:transparent}
+.modes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:340px}
+.mode{position:relative;overflow:hidden;padding:0;text-align:left;color:var(--plum);background:var(--mango);display:flex;align-items:flex-end}
+.mode+.mode{background:var(--aqua)}
+.mode canvas{position:absolute;inset:0;width:100%;height:100%}
+.mode span{position:relative;display:grid;gap:4px;padding:18px max(16px,4vw) 20px;justify-items:start;max-width:420px}
+.mode b{font:400 clamp(32px,5.4vw,52px)/1.05 "Dela Gothic One",sans-serif;white-space:nowrap}
+.mode i{font-style:normal;font-weight:600;font-size:17px;line-height:1.35}
+.mode em{font-style:normal;font-weight:800;background:var(--plum);color:#fff;border-radius:12px;padding:10px 20px;margin-top:8px}
+.mode:hover em{background:var(--pink)}
+.mode:focus-visible{outline-offset:-6px;outline-color:var(--plum)}
+@media(max-width:620px){.modes{grid-template-columns:minmax(0,1fr);grid-template-rows:1fr 1fr;min-height:470px}.mode span{max-width:52%}.mode i{font-size:16px}}
+.opts{display:flex;flex-wrap:wrap;gap:16px 36px;padding:18px max(16px,4vw) 24px}
+fieldset{border:0;margin:0;padding:0}
+legend{padding:0;font-weight:800;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;display:block}
+.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chips span{display:block;padding:9px 15px;min-height:44px;border-radius:12px;box-shadow:inset 0 0 0 2px var(--line);font-weight:600}
+.chips input:checked+span{background:var(--ink);color:var(--bg);box-shadow:none}
+.chips input:focus-visible+span{outline:3px solid var(--pink);outline-offset:2px}
+.modes.one{grid-template-columns:minmax(0,1fr);grid-template-rows:1fr}
+#exam{flex-basis:100%}#exam b{display:block;font-size:20px;font-weight:800}
+.foot{flex-basis:100%;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;color:var(--soft)}
+</style>
+<header class="top"><h1>Chém quả, chụm bóng · Hóa 11</h1><button class="cup" id="openBoard" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H3.5c0 3 1.5 5 4 5M17 6h3.5c0 3-1.5 5-4 5M12 14v4M8 20h8"/></svg>Xếp hạng</button><claude-people></claude-people><claude-comment></claude-comment><claude-share></claude-share></header>
+<div class="modes">
+<button class="mode" id="goFruit" type="button"><canvas id="artFruit" aria-hidden="true"></canvas><span><b>Hoa Quả</b><i>Vung ngón trỏ chém đáp án đúng</i><em>Chơi</em></span></button>
+<button class="mode" id="goBubble" type="button"><canvas id="artBubble" aria-hidden="true"></canvas><span><b>Bong Bóng</b><i>Chụm hai ngón bóp đáp án đúng</i><em>Chơi</em></span></button>
+</div>
+<div class="opts">
+<div id="exam" hidden><b id="examT"></b><span id="examD"></span></div>
+<fieldset class="own"><legend>Bộ câu hỏi</legend><div class="chips" id="cPack"></div></fieldset>
+<fieldset class="own"><legend>Thời gian mỗi câu</legend><div class="chips" id="cSec"></div></fieldset>
+<fieldset class="own"><legend>Số câu</legend><div class="chips" id="cNum"></div></fieldset>
+<div class="foot"><button class="btn own" id="edit" type="button">Soạn câu hỏi</button><!--WEB--><span id="best"></span></div>
+</div>
+</main>
+
+<dialog id="how" aria-labelledby="howT">
+<style>
+#demo{display:block;width:100%;height:clamp(110px,24vh,180px);flex:none}
+.steps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px}
+.steps svg{width:36px;height:36px;fill:none;stroke:var(--pink);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.steps b{display:block;font-weight:800}
+.who{padding:12px 20px 0;display:grid;gap:6px;border-top:2px solid var(--line)}
+.who label{font-weight:800}
+.who input{border:2px solid var(--line);border-radius:12px;background:transparent;min-height:48px;padding:8px 14px;font-weight:600;font-size:18px}
+.who input:focus{border-color:var(--pink);outline:none}
+#note{margin-top:14px;padding:12px 14px;border-radius:12px;background:var(--mango);color:var(--plum);font-weight:600}
+</style>
+<canvas id="demo" aria-hidden="true"></canvas>
+<div class="body">
+<h2 id="howT" style="font-size:26px">Cách chơi</h2>
+<ol class="steps">
+<li><svg viewBox="0 0 32 32"><path d="M4 10h6l2-4h8l2 4h6v16H4z"/><circle cx="16" cy="17.5" r="5"/></svg><div><b>1. Cho phép dùng camera</b>Khi trình duyệt hỏi, bấm "Cho phép" để game nhận ra bàn tay. Hình được xử lý ngay trên máy, không gửi đi đâu.</div></li>
+<li><svg viewBox="0 0 32 32"><path d="M10 17V7a2 2 0 0 1 4 0v8V5a2 2 0 0 1 4 0v10V7a2 2 0 0 1 4 0v9-5a2 2 0 0 1 4 0v9c0 5-3 8-8 8-4 0-6-2-8-5l-4-6c-1-2 1-4 3-2z"/></svg><div><b>2. Giơ tay lên trước màn hình</b><span id="howDo"></span></div></li>
+<li><svg viewBox="0 0 32 32"><circle cx="16" cy="18" r="10"/><path d="M16 18v-5M13 4h6M16 4v4M24 9l2-2"/></svg><div><b>3. Trả lời nhanh để ghi điểm cao</b>Đúng được 100 điểm, càng sớm càng cộng thêm, cao nhất 200. Sai bị trừ 50.</div></li>
+<li><svg viewBox="0 0 32 32"><path d="M12 22c0-3-4-5-4-10a8 8 0 0 1 16 0c0 5-4 7-4 10zM13 26h6M14 29h4"/></svg><div><b>Mẹo</b>Đứng cách màn hình khoảng 50–80 cm, chỗ đủ sáng để camera nhìn rõ tay.</div></li>
+</ol>
+<p id="note" role="status" hidden></p>
+</div>
+<div class="who"><label for="who">Tên người chơi</label><input id="who" type="text" maxlength="24" autocomplete="off" enterkeyhint="done" placeholder="Ví dụ: Minh Anh 11.3"></div>
+<div class="acts"><button class="btn" id="byTouch" type="button">Chơi bằng cảm ứng</button><button class="btn main" id="byCam" type="button">Bật camera và chơi</button></div>
+</dialog>
+
+<dialog id="editor" aria-labelledby="edT">
+<style>
+#src{width:100%;min-height:min(40vh,320px);resize:vertical;border:2px solid var(--line);border-radius:12px;background:transparent;padding:12px;margin:12px 0 6px;display:block}
+#edMsg{min-height:3em;font-weight:600}
+</style>
+<div class="body">
+<h2 id="edT" style="font-size:26px">Soạn câu hỏi</h2>
+<p style="margin-top:8px">Dòng đầu là câu hỏi, các dòng sau là 2 đến 4 đáp án. Đặt dấu * trước đáp án đúng. Cách mỗi câu một dòng trống.</p>
+<label for="src" style="position:absolute;opacity:0">Nội dung câu hỏi</label>
+<textarea id="src" spellcheck="false" placeholder="Chất nào là alkane?
+*Propane
+Propene
+Propyne
+Benzene
+
+Khí kích thích quả mau chín là
+*Ethylene
+Methane
+Acetylene"></textarea>
+<p id="edMsg" role="status"></p>
+</div>
+<div class="acts"><button class="btn" id="edX" type="button">Đóng</button><button class="btn main" id="edOk" type="button">Lưu</button></div>
+</dialog>
+
+<section id="play" hidden aria-label="Màn chơi">
+<style>
+#play{position:fixed;inset:0;overflow:hidden;background:#7fd3dc;touch-action:none;user-select:none;-webkit-user-select:none;color:var(--plum)}
+#play video,#stage{position:absolute;inset:0;width:100%;height:100%}
+#play video{object-fit:cover;transform:scaleX(-1)}
+.hud{position:absolute;inset:0 0 auto;padding:max(10px,env(safe-area-inset-top)) 12px 0;display:grid;gap:8px;justify-items:center;pointer-events:none}
+.bar{display:flex;align-items:center;gap:8px;width:100%;max-width:860px}
+.bar button{pointer-events:auto;width:46px;height:46px;flex:none;border-radius:14px;background:#fff;display:grid;place-items:center;padding:0}
+.bar svg{width:24px;height:24px;fill:none;stroke:var(--plum);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.tag{background:#fff;border-radius:14px;height:46px;padding:0 14px;display:flex;align-items:center;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+#score{background:var(--pink);color:#fff;font-size:20px;min-width:74px;justify-content:center}
+.time{flex:1;height:46px;border-radius:14px;background:#fff;position:relative;overflow:hidden;display:grid;place-items:center;font-weight:800;font-size:20px;font-variant-numeric:tabular-nums}
+.time i{position:absolute;inset:0;background:var(--mango);transform-origin:left}
+.time.low i{background:#ff7d8d}
+.time b{position:relative}
+.hud.pre .tag,.hud.pre .time{visibility:hidden}
+#card{background:#fff;border-radius:18px;padding:12px 20px 14px;width:fit-content;max-width:min(860px,100%);text-align:center}
+#q{font-size:clamp(19px,3.2vw,36px);font-weight:800;line-height:1.25;text-wrap:balance}
+#ans{font-weight:800;color:var(--pink);font-size:clamp(17px,2.2vw,24px)}
+#tip{position:absolute;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--plum);color:#fff;font-weight:600;border-radius:14px;padding:10px 18px;width:max-content;max-width:calc(100% - 32px);text-align:center;pointer-events:none}
+#mid{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;text-align:center;padding:24px;pointer-events:none}
+#mid .big{font-size:clamp(30px,6vw,56px);background:#fff;border-radius:22px;padding:14px 26px;max-width:min(92vw,720px)}
+#mid.num .big{font-size:clamp(90px,22vw,180px);background:var(--pink);color:#fff;width:1.7em;height:1.7em;border-radius:50%;display:grid;place-items:center;padding:0}
+.load{width:min(320px,80vw);background:#fff;border-radius:14px;padding:12px 16px;font-weight:600}
+.load div{height:10px;border-radius:5px;background:#f3d9e4;overflow:hidden;margin-top:8px}
+.load i{display:block;height:100%;width:0;background:var(--pink)}
+</style>
+<video id="cam" playsinline muted hidden></video>
+<canvas id="stage"></canvas>
+<div class="hud" id="hud">
+<div class="bar"><button id="pause" type="button" aria-label="Tạm dừng"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button><div class="tag" id="num"></div><div class="time" id="time"><i id="timeBar"></i><b id="timeN"></b></div><div class="tag" id="score" aria-label="Điểm">0</div><button id="snd" type="button" aria-label="Âm thanh"><svg viewBox="0 0 24 24"><path d="M4 9.5v5h4l5 4v-13l-5 4z"/><path id="sndW" d="M16.5 9a4.5 4.5 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg></button></div>
+<div id="card"><div id="q" aria-live="polite"></div><div id="ans" hidden></div></div>
+</div>
+<div id="mid" hidden><div class="big" id="midT"></div><div class="load" id="load"><span id="loadT"></span><div><i id="loadB"></i></div></div></div>
+<div id="tip" role="status" hidden></div>
+</section>
+
+<dialog id="rest" aria-labelledby="restT">
+<div class="body"><h2 id="restT" style="font-size:28px">Đang tạm dừng</h2></div>
+<div class="acts"><button class="btn" id="quit" type="button">Thoát</button><button class="btn" id="again0" type="button">Chơi lại</button><button class="btn main" id="resume" type="button">Chơi tiếp</button></div>
+</dialog>
+
+<dialog id="end" aria-labelledby="endS">
+<style>
+.sum{background:var(--mango);color:var(--plum);padding:22px 20px;text-align:center}
+.sum .big{font-size:64px}
+.sum p{font-weight:600}
+#endR{margin-top:10px;font-weight:800;min-height:1.5em}
+#endR button{min-height:44px;border-radius:12px;background:var(--plum);color:#fff;font-weight:800;padding:8px 16px;margin-left:8px}
+#end .acts .btn{flex-basis:130px;padding-inline:12px}
+#log{list-style:none;margin:0;padding:0}
+#log li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+#log svg{width:24px;height:24px;margin-top:1px;fill:none;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+#log b{display:block;font-weight:800}
+</style>
+<div class="sum"><p id="endH"></p><div class="big" id="endS"></div><p id="endD"></p><p id="endR" role="status"></p></div>
+<div class="body" style="padding-top:6px"><ul id="log"></ul></div>
+<div class="acts"><button class="btn" id="toHome" type="button">Về trang đầu</button><button class="btn" id="toBoard" type="button">Bảng xếp hạng</button><button class="btn" id="nextP" type="button">Người khác chơi</button><button class="btn main" id="again" type="button">Chơi lại</button></div>
+</dialog>
+
+<dialog id="board" aria-labelledby="bT">
+<style>
+#board{width:min(640px,calc(100vw - 24px))}
+.bh{background:var(--mango);color:var(--plum);padding:18px 20px 0;flex:none}
+.bh:has(#pod[hidden]){padding-bottom:18px}
+.bh h2{font-size:clamp(26px,5vw,34px)}
+.bh p{font-weight:600;margin-top:4px}
+.bh .chips{margin-top:10px}
+.bh .chips span{box-shadow:inset 0 0 0 2px var(--plum)}
+.bh .chips input:checked+span{background:var(--plum);color:#fff}
+#pod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:end;margin-top:12px}
+#pod div{text-align:center;font-weight:800;line-height:1.25;overflow-wrap:anywhere}
+#pod img{display:block;margin:0 auto 2px;width:64px;height:64px}
+#pod div:nth-child(2) img{width:88px;height:88px}
+#pod span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#pod b{display:grid;align-content:start;justify-items:center;padding-top:6px;margin-top:6px;border-radius:14px 14px 0 0;color:#fff;font:400 22px/1.2 "Dela Gothic One",sans-serif;font-variant-numeric:tabular-nums;height:72px;background:#0b7583}
+#pod div:nth-child(2) b{height:98px;background:var(--pink);font-size:28px}
+#pod div:nth-child(3) b{height:58px;background:#6d2359}
+#pod small{font:800 14px/1.2 "Be Vietnam Pro",sans-serif}
+#rows{list-style:none;margin:0;padding:0}
+#rows li{display:grid;grid-template-columns:34px 40px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+#rows img{width:40px;height:40px}
+#rows b{font-weight:800;overflow-wrap:anywhere;display:block;line-height:1.3}
+#rows small{font-size:14px;color:var(--soft)}
+#rows i{font:400 20px/1 "Dela Gothic One",sans-serif;font-variant-numeric:tabular-nums}
+#rows em{font-style:normal;font-weight:800;text-align:center;font-variant-numeric:tabular-nums}
+#rows .me{background:var(--mango);color:var(--plum);border-radius:12px;padding-inline:8px;margin-inline:-8px;border:0}
+#rows .me small{color:var(--plum)}
+#bE{padding:22px 0;text-align:center;font-weight:600}
+</style>
+<div class="bh"><h2 id="bT">Bảng xếp hạng</h2><p id="bD"></p><div class="chips" id="bM"></div><div id="pod"></div></div>
+<div class="body"><ol id="rows"></ol><p id="bE" hidden></p></div>
+<div class="acts"><button class="btn" id="bX" type="button">Xóa bảng này</button><button class="btn main" id="bOk" type="button">Đóng</button></div>
+</dialog>
+<!--WEBDLG-->
+<script type="text/x-run">
+// Câu hỏi: [câu hỏi, đáp án đúng, sai, sai, sai]
+const PACKS={"b15": {"name": "Alkane", "q": [["Alkane là những hydrocarbon no, mạch hở, có công thức chung là", "CₙH₂ₙ₊₂ (n ≥ 1)", "CₙH₂ₙ (n ≥ 2)", "CₙH₂ₙ₋₂ (n ≥ 2)", "CₙH₂ₙ₋₆ (n ≥ 6)"], ["Số đồng phân cấu tạo tương ứng với công thức phân tử C₄H₁₀ là", "2", "1", "3", "4"], ["Số đồng phân cấu tạo tương ứng với công thức phân tử C₅H₁₂ là", "3", "1", "2", "4"], ["Dãy nào sau đây chỉ gồm các chất thuộc dãy đồng đẳng của alkane?", "CH₄, C₂H₆, C₄H₁₀, C₅H₁₂", "C₂H₂, C₃H₄, C₄H₆, C₅H₈", "CH₄, C₂H₂, C₃H₄, C₄H₁₀", "C₂H₆, C₃H₈, C₅H₁₀, C₆H₁₂"], ["Tên gọi của chất có công thức C₃H₈ là", "Propane", "Methane", "Butane", "Pentane"], ["Nhóm nguyên tử CH₃- có tên là", "Methyl", "Ethyl", "Propyl", "Butyl"], ["Nhóm nguyên tử CH₃CH₂- có tên là", "Ethyl", "Methyl", "Propyl", "Butyl"], ["Methane tan ít trong dung môi nào sau đây?", "Nước", "Benzene", "Hexane", "Octane"], ["Đặc điểm nào sau đây là của hydrocarbon no?", "Chỉ có liên kết đơn", "Chỉ có liên kết đôi", "Có ít nhất một vòng no", "Có ít nhất một liên kết đôi"], ["Ở điều kiện thường alkane nào sau đây ở thể khí?", "Neopentane", "Hexane", "Heptane", "Pentane"], ["Phản ứng đặc trưng của alkane là", "Phản ứng thế", "Phản ứng tách", "Phản ứng cộng", "Phản ứng oxi hóa"], ["Cho methane tác dụng với khí chlorine (ánh sáng) theo tỉ lệ mol tương ứng 1:2, sau phản ứng sản phẩm hữu cơ thu được là", "CH₂Cl₂", "CH₃Cl", "CHCl₃", "CCl₄"], ["Các alkane không tham gia loại phản ứng nào?", "Phản ứng cộng", "Phản ứng thế", "Phản ứng tách", "Phản ứng cháy"], ["Phản ứng của alkane với Cl₂ (ánh sáng) được gọi là phản ứng", "Halogen hóa", "Hydrogen hóa", "Hydrate hóa", "Oxi hóa"], ["Điều kiện tối thiểu trong phản ứng thế nguyên tử hydrogen của trong alkane bằng nguyên tử halogen là", "Chiếu sáng hoặc đun nóng", "Bóng tối, nhiệt độ thường", "Bóng tối, 25⁰C", "Nhiệt độ cao"], ["Xăng là hỗn hợp của hai chất nào dưới đây", "Heptane và isooctane", "Methane và ethane", "Propane và butane", "Heptane và octane"], ["LPG (Liquefied Petroleum Gas) thương phẩm chứa chất nào sau đây", "Propane và butane", "Methane và ethane", "Heptane và octane", "Heptane và isooctane"], ["Trong phân tử 2, 2, 4 - trimethylpentane có bao nhiêu nguyên tử hydrogen?", "18", "8", "12", "16"], ["Tên của alkane nào sau đây không đúng?", "3 - methyl butane", "2 - methyl butane", "2, 2 - dimethyl butane", "2, 3 - dimethyl butane"], ["Công thức cấu tạo thu gọn của 2,2-dimethylpropane là", "(CH₃)₄C", "(CH₃)₂CHCH₂CH₃", "CH₃CH₂CH₂CH₂CH₃", "CH₃CH₂CH(CH₃)₂"], ["Hợp chất 2,3-dimetylbutane có thể tạo thành bao nhiêu gốc hóa trị I?", "2 gốc", "6 gốc", "4 gốc", "5 gốc"], ["Hợp chất hữu cơ X có tên gọi là: 2 - chloro - 3 - methylpentane. Công thức cấu tạo của X là", "CH₃CH(Cl)CH(CH₃)CH₂CH₃", "CH₃CH₂CH(Cl)CH(CH₃)₂", "CH₃CH₂CH(CH₃)CH₂CH₂Cl", "CH₃CH(Cl)CH₃CH(CH₃)CH₃"], ["Phản ứng thế giữa 2, 3-dimethylbutane với Cl₂ (tỉ lệ 1:1) cho mấy sản phẩm thế?", "2", "3", "4", "5"], ["Iso-hexane tác dụng với chlorine (có chiếu sáng) có thể tạo tối đa bao nhiêu dẫn xuất monochloro?", "5", "3", "4", "6"]]}, "b16": {"name": "Alkene, alkyne", "q": [["Công thức phân tử chung của alkene là", "CₙH₂ₙ(n≥2)", "CₙH₂ₙ(n≥1)", "CₙH₂ₙ(n≥4)", "CₙH₂ₙ(n≥3)"], ["Công thức phân tử chung của alkyne là", "CₙH₂ₙ₋₂(n≥2)", "CₙH₂ₙ₋₂(n≥1)", "CₙH₂ₙ(n≥4)", "CₙH₂ₙ₊₂(n≥2)"], ["Tên thay thế alkene có công thức C₂H₄", "Ethene", "Ethane", "Ethyne", "Ethylene"], ["Tên thường alkyne có công thức C₂H₂", "Acetylene", "Ethene", "Ethyne", "Ethylene"], ["Tên thay thế alkene có công thức CH₂=CH-CH₃", "Propene", "Propane", "Propyne", "Propylene"], ["Tên thay thế alkene có công thức CH₂=CH-CH₂ - CH₃", "But-1-ene", "But-2-ene", "But-1-yne", "But-2-yne"], ["Chất nào sau đây không có đồng phân hình học?", "(CH₃)₂C=CHCH₃", "CH₃CH=CHCH₃", "CH₃CH=CHCH(CH₃)₂", "(CH₃)₂CHCH=CHCH(CH₃)₂"], ["Ứng với công thức phân tử C₅H₈ có bao nhiêu alkyne là đồng phân cấu tạo của nhau?", "3", "2", "5", "4"], ["Trong phân tử ethylene các nguyên tử carbon và hydrogen", "Thuộc cùng một mặt phẳng", "Thuộc cùng một đường thẳng", "Không thuộc cùng một mặt phẳng", "Thuộc cùng một góc"], ["Phản ứng đặc trưng của alkene là", "Phản ứng cộng", "Phản ứng tách", "Phản ứng thế", "Phản ứng oxi hóa"], ["Để phân biệt giữa ethane và ethene , dùng phản ứng nào là thuận tiện nhất?", "Phản ứng với nước bromine", "Phản ứng đốt cháy", "Phản ứng cộng với H₂", "Phản ứng trùng hợp"], ["Số đồng phân cấu tạo alkene của C₄H₈ là", "3", "4", "6", "5"], ["Số đồng phân alkene của C₄H₈ là", "4", "7", "6", "5"], ["C₄H₆ có bao nhiêu đồng phân alkyne", "2", "5", "3", "4"], ["Có bao nhiêu đồng phân alkyne C₅H₈ tác dụng được với dung dịch AgNO₃/NH₃ tạo kết tủa", "2", "3", "4", "1"], ["Khi cho ethene tác dụng với hydrogen có xúc tác Ni sản phẩm thu được có tên gọi là", "Ethane", "Ethyne", "Ethene", "Methane"], ["Dẫn khí ethene qua dung dịch bromine thấy dung dịch bị mất màu. Sản phẩm tạo ra là chất nào", "CH₂Br-CH₂Br", "CH₃-CH₂Br", "CH₃-CHBr₂", "CHBr₂-CHBr₂"], ["Dẫn khí ethyne qua dung dịch bromine thấy dung dịch bị mất màu. Sản phẩm tạo ra là chất nào", "CHBr₂-CHBr₂", "CH₃-CH₂Br", "CH₂Br-CH₂Br", "CH₃-CHBr₂"], ["But-1-ene tác dụng với HBr tạo ra sản phẩm chính có công thức cấu tạo nào sau đây?", "CH₃CH₂CHBrCH₃", "CH₃CHBrCHBrCH₃", "CH₃CH₂CH₂CH₂Br", "BrCH₂CH₂CH₂CH₂Br"], ["Khi cho ethene tác dụng với nước, xúc tác H₃PO₄ sản phẩm thu được có tên gọi là", "Ethyl alcohol", "Propyl alcohol", "Ethyl", "Ethane"], ["Khi cho ethyne tác dụng với nước, Hg²⁺, H₂SO₄, t⁰ sản phẩm thu được có tên gọi là", "Ethanal", "Propyl alcohol", "Ethyl alcohol", "Ethane"], ["Khi cho propylene tác dụng với dung dịch bromine sản phẩm thu được có tên gọi là", "1,2-dibromopropane", "1,1-dibromporopane", "2-bromopropane", "1-bromopropane"], ["Khi cho propyne tác dụng với dung dịch bromine dư sản phẩm chính thu được có tên gọi là", "1,1,2,2-tetrabromopropane", "1,2-dibromopropane", "2-bromopropane", "1-bromopropane"], ["Khi cho propyne tác dụng với HBr (tỉ lệ mol 1:1) sản phẩm chính thu được có tên gọi là", "2-bromopropene", "1,2-dibromopropane", "1,1,2,2-tetrabromporopane", "1-bromopropane"], ["Khi cho propyne tác dụng với HBr (tỉ lệ mol 1:2) sản phẩm chính thu được có tên gọi là", "2,2-dibromopropane", "1,2-dibromopropane", "1,1,2,2-tetrabromporopane", "2-bromopropene"], ["Khi cho propyne tác dụng với H₂O sản phẩm chính thu được có công thức", "CH₃-CO-CH₃", "CH₂=C(OH)-CH₃", "CH₃CH₂CHO", "CH₃COOCH₃"]]}, "b17": {"name": "Arene", "q": [["Công thức chung của alkylbenzen là", "CₙH₂ₙ₋₆ (n≥6)", "CₙH₂ₙ (n≥2)", "CₙH₂ₙ (n≥3)", "CₙH₂ₙ₋₆ (n≥5)"], ["Chất nào sau đây thuộc dãy đồng đẳng của benzene?", "C₆H₅-CH₂-CH₃", "C₆H₅-C≡CH", "C₆H₅-CH=CH₂", "C₆H₅Cl"], ["Styrene có công thức phân tử C₈H₈ và có công thức cấu tạo: C₆H₅CH=CH₂. Khẳng định nào sau đây là đúng", "Styrene là hydrocarbon thơm", "Styrene là đồng đẳng của benzen", "Styrene là đồng đẳng của ethylene", "Styrene là hydrocarbon không no"], ["Alkylbenzene là hydrocarbon có chứa", "Gốc alkyl và một vòng benzene", "Vòng benzene", "Gốc alkyl và vòng benzene", "Gốc alkyl và hai vòng benzene"], ["Gốc C₆H₅–CH₂– và gốc C₆H₅– có tên gọi là", "Benzyl và phenyl", "Phenyl và benzyl", "Vinyl và anlyl", "Anlyl và vinyl"], ["Chất nào sau đây là chất rắn, màu trắng?", "Naphthalene", "Benzene", "Toluene", "Styrene"], ["Phản ứng chứng minh tính chất no; không no của benzene lần lượt là", "Thế, cộng", "Cộng, nitro hóa", "Cháy, cộng", "Cộng, bromine hoá"], ["Phản ứng của benzene với các chất nào sau đây gọi là phản ứng nitro hóa?", "HNO₃ đặc/H₂SO₄ đặc", "HNO₃ đậm đặc", "HNO₃ loãng/H₂SO₄ đặc", "HNO₂ đặc/H₂SO₄ đặc"], ["Benzene tác dụng được với chất nào sau đây ở điều kiện thích hợp?", "Br₂/FeBr₃, t°", "Dung dịch Br₂", "NaCl khan", "Dung dịch NaOH"], ["Benzene phản ứng được với tất cả nhóm chất nào sau đây", "H₂,Cl₂, HNO₃ đặc ( xt H₂SO₄)", "O₂, Cl₂, HBr", "dung dịch Br₂, H₂, Cl₂", "H₂, KMnO₄,C₂H₅OH"], ["Ứng với công thức C₈H₁₀ có bao nhiêu đồng phân hydrocarbon thơm", "4", "2", "1", "3"], ["Styrene cộng với H₂ (dư) có xúc tác Ni, t° thì sản phẩm là", "Ethylcyclohexane", "Ethylbenzene", "Methylcyclohexane", "Vinyl cyclohexane"], ["Sản phẩm tạo thành khi cho benzene tác dụng với HNO₃ đặc có H₂SO₄ đ; t⁰ ( tỉ lệ mol 1:1), là", "Nitrobenzene", "o-dinitrobenzene", "m-dinitrobenzene", "p-dinitrobenzene"], ["A có công thức phân tử là C₈H₈, tác dụng với dung dịch KMnO₄ ở nhiệt độ thường tạo ra alcohol 2 chức. 1 mol A tác dụng tối đa với", "4 mol H₂; 1 mol bromine", "3 mol H₂; 1 mol bromine", "3 mol H₂; 3 mol bromine", "4 mol H₂; 4 mol bromine"], ["Chất nào sau đây khi đun nóng với dung dịch KMnO₄/H₂SO₄ tạo thành hợp chất hữu cơ đơn chức?", "C₆H₅CH₃", "m-CH₃C₆H₄CH₃", "o-CH₃C₆H₄CH₃", "p-CH₃C₆H₄CH₃"], ["Để phân biệt styrene và phenylacetylene chỉ cần dùng chất nào sau đây?", "Dung dịch AgNO₃/NH₃", "Nước bromine", "Dung dịch KMnO₄", "Khí oxygen dư"]]}, "nb": {"name": "Nhận biết, điều kiện", "q": [["Thuốc thử phân biệt but-1-yne và but-2-yne là", "dung dịch AgNO₃/NH₃", "nước bromine", "dung dịch KMnO₄", "dung dịch NaOH"], ["Ở điều kiện thường, chất làm mất màu nước bromine là", "ethylene", "methane", "benzene", "toluene"], ["Dẫn acetylene vào dung dịch AgNO₃/NH₃ thấy", "kết tủa màu vàng", "kết tủa màu trắng", "dung dịch hóa xanh", "không có hiện tượng"], ["Khí dùng để kích thích quả mau chín là", "ethylene", "methane", "acetylene", "propane"], ["Khí dùng trong đèn xì để hàn, cắt kim loại là", "acetylene", "methane", "ethylene", "butane"], ["Sản phẩm chính khi cộng HBr vào propene là", "2-bromopropane", "1-bromopropane", "1,2-dibromopropane", "propane"], ["Chất có đồng phân hình học là", "but-2-ene", "but-1-ene", "2-methylpropene", "propene"], ["Alkane ở thể khí trong điều kiện thường là", "butane", "hexane", "pentane", "octane"], ["Trùng hợp ethylene thu được", "polyethylene (PE)", "PVC", "polystyrene (PS)", "cao su buna"], ["Thành phần chính của khí thiên nhiên là", "methane", "ethane", "propane", "butane"], ["Đun toluene với dung dịch KMnO₄, nhóm methyl bị oxi hóa thành muối của", "benzoic acid", "acetic acid", "phenol", "benzaldehyde"], ["Công thức chung của dãy đồng đẳng benzene là", "CₙH₂ₙ₋₆ (n ≥ 6)", "CₙH₂ₙ₋₂ (n ≥ 2)", "CₙH₂ₙ (n ≥ 2)", "CₙH₂ₙ₊₂ (n ≥ 1)"], ["Điều kiện phản ứng: Thế chlorine vào alkane", "ánh sáng hoặc đun nóng", "Br₂, xúc tác FeBr₃, đun nóng", "HNO₃ đặc, H₂SO₄ đặc", "dung dịch AgNO₃ trong NH₃"], ["Điều kiện phản ứng: Cracking alkane", "nhiệt độ cao, có xúc tác", "Br₂, xúc tác FeBr₃, đun nóng", "HNO₃ đặc, H₂SO₄ đặc", "ánh sáng tử ngoại, đun nóng"], ["Điều kiện phản ứng: Cộng H₂ vào alkyne tạo alkene", "xúc tác Lindlar, đun nóng", "nhiệt độ cao, có xúc tác", "dung dịch AgNO₃ trong NH₃", "HNO₃ đặc, H₂SO₄ đặc"], ["Điều kiện phản ứng: Cộng H₂ hoàn toàn vào alkene, alkyne", "xúc tác Ni, đun nóng", "Br₂, xúc tác FeBr₃, đun nóng", "ánh sáng tử ngoại, đun nóng", "HNO₃ đặc, H₂SO₄ đặc"], ["Điều kiện phản ứng: Thế bromine vào vòng benzene", "Br₂, xúc tác FeBr₃, đun nóng", "dung dịch AgNO₃ trong NH₃", "nhiệt độ cao, có xúc tác", "ánh sáng hoặc đun nóng"], ["Điều kiện phản ứng: Nitro hóa benzene", "HNO₃ đặc, H₂SO₄ đặc", "xúc tác Ni, đun nóng", "xúc tác Lindlar, đun nóng", "nhiệt độ cao, có xúc tác"], ["Điều kiện phản ứng: Cộng chlorine vào benzene", "ánh sáng tử ngoại, đun nóng", "ánh sáng hoặc đun nóng", "Br₂, xúc tác FeBr₃, đun nóng", "dung dịch AgNO₃ trong NH₃"], ["Điều kiện phản ứng: Nhận biết alk-1-yne", "dung dịch AgNO₃ trong NH₃", "Br₂, xúc tác FeBr₃, đun nóng", "xúc tác Ni, đun nóng", "HNO₃ đặc, H₂SO₄ đặc"]]}, "ten": {"name": "Tên gọi, công thức", "q": [["Công thức phân tử của Naphthalene là", "C₁₀H₈", "C₆H₁₂", "C₄H₁₀", "C₉H₁₂"], ["Công thức phân tử của 2-Methylpropene là", "C₄H₈", "C₅H₈", "C₄H₆", "C₃H₆"], ["Công thức phân tử của Styrene là", "C₈H₈", "C₅H₈", "C₂H₂", "C₂H₄"], ["Công thức phân tử của 2-Methylbuta-1,3-diene là", "C₅H₈", "C₂H₆", "C₂H₄", "C₆H₆"], ["Hydrocarbon có công thức phân tử C₂H₆ là", "Ethane", "Butane", "Hexane", "2,2,4-Trimethylpentane"], ["Công thức phân tử của o-Xylene là", "C₈H₁₀", "C₆H₁₂", "C₄H₁₀", "C₆H₁₄"], ["Hydrocarbon có công thức phân tử C₈H₈ là", "Styrene", "o-Xylene", "m-Xylene", "Ethylbenzene"], ["Hydrocarbon có công thức phân tử C₂H₄ là", "Ethylene", "Propene", "trans-But-2-ene", "cis-But-2-ene"], ["Hydrocarbon có công thức phân tử C₉H₁₂ là", "Cumene", "m-Xylene", "Naphthalene", "Benzene"], ["Hydrocarbon có công thức phân tử C₆H₁₂ là", "Cyclohexane", "Pentane", "2-Methylpropane", "Butane"], ["Công thức phân tử của trans-But-2-ene là", "C₄H₈", "C₆H₆", "C₂H₆", "C₇H₈"], ["Công thức phân tử của Acetylene là", "C₂H₂", "C₂H₄", "C₃H₈", "C₂H₆"], ["Công thức phân tử của Pentane là", "C₅H₁₂", "C₆H₁₄", "C₄H₁₀", "C₉H₁₂"], ["Công thức phân tử của 2-Methylpropane là", "C₄H₁₀", "C₆H₁₂", "C₅H₁₂", "C₈H₁₀"], ["Hydrocarbon có công thức phân tử C₇H₈ là", "Toluene", "o-Xylene", "Styrene", "Ethylbenzene"], ["Công thức phân tử của Toluene là", "C₇H₈", "C₃H₆", "C₈H₈", "C₆H₆"], ["Hydrocarbon có công thức phân tử C₆H₁₄ là", "Hexane", "2,2,4-Trimethylpentane", "Ethane", "2-Methylbutane"], ["Công thức phân tử của Methane là", "CH₄", "C₄H₈", "C₅H₈", "C₃H₈"], ["Công thức phân tử của Hexane là", "C₆H₁₄", "C₆H₁₂", "C₁₀H₈", "C₉H₁₂"], ["Công thức phân tử của 2,2,4-Trimethylpentane là", "C₈H₁₈", "C₁₀H₈", "C₆H₁₄", "C₆H₁₂"], ["Công thức phân tử của Cumene là", "C₉H₁₂", "C₆H₁₄", "C₄H₁₀", "C₈H₁₀"], ["Gốc benzyl có công thức là", "C₆H₅-CH₂-", "CH₃-", "CH₂=CH-", "CH₂=CH-CH₂-"], ["Công thức phân tử của Ethane là", "C₂H₆", "C₈H₈", "C₅H₈", "C₃H₆"], ["Gốc ethyl có công thức là", "C₂H₅-", "CH₂=CH-CH₂-", "CH₃-CH₂-CH₂-", "C₆H₅-"], ["Hydrocarbon có công thức phân tử C₆H₆ là", "Benzene", "Toluene", "Naphthalene", "o-Xylene"], ["Công thức phân tử của Ethylbenzene là", "C₈H₁₀", "C₄H₁₀", "C₅H₁₂", "C₁₀H₈"], ["Công thức phân tử của Propane là", "C₃H₈", "C₅H₈", "C₇H₈", "C₄H₆"], ["Gốc allyl có công thức là", "CH₂=CH-CH₂-", "C₂H₅-", "CH₂=CH-", "CH₃-CH₂-CH₂-"], ["Công thức phân tử của Propyne là", "C₃H₄", "C₇H₈", "C₃H₈", "C₈H₈"], ["Công thức phân tử của But-1-yne là", "C₄H₆", "C₅H₈", "C₂H₂", "C₂H₆"], ["Công thức phân tử của 2,2-Dimethylpropane là", "C₅H₁₂", "C₆H₁₂", "C₉H₁₂", "C₈H₁₈"], ["Công thức phân tử của cis-But-2-ene là", "C₄H₈", "C₃H₄", "C₈H₈", "C₃H₆"], ["Công thức phân tử của Buta-1,3-diene là", "C₄H₆", "C₅H₈", "C₄H₈", "C₂H₂"], ["Hydrocarbon có công thức phân tử C₂H₂ là", "Acetylene", "But-1-yne", "Propyne", "But-2-yne"], ["Gốc isopropyl có công thức là", "(CH₃)₂CH-", "C₆H₅-CH₂-", "CH₃-", "C₂H₅-"], ["Công thức phân tử của But-2-yne là", "C₄H₆", "C₇H₈", "C₈H₈", "C₂H₆"], ["Hydrocarbon có công thức phân tử C₃H₄ là", "Propyne", "But-2-yne", "Acetylene", "But-1-yne"], ["Hydrocarbon có công thức phân tử C₈H₁₈ là", "2,2,4-Trimethylpentane", "2,2-Dimethylpropane", "2-Methylbutane", "2-Methylpropane"], ["Công thức phân tử của Cyclohexane là", "C₆H₁₂", "C₁₀H₈", "C₆H₁₄", "C₉H₁₂"], ["Hydrocarbon có công thức phân tử C₅H₈ là", "2-Methylbuta-1,3-diene", "2-Methylpropene", "Propyne", "2-Methylbutane"], ["Gốc methyl có công thức là", "CH₃-", "CH₂=CH-CH₂-", "CH₃-CH₂-CH₂-", "C₆H₅-CH₂-"], ["Công thức phân tử của 2-Methylbutane là", "C₅H₁₂", "C₆H₁₂", "C₆H₁₄", "C₈H₁₈"], ["Công thức phân tử của p-Xylene là", "C₈H₁₀", "C₅H₁₂", "C₄H₁₀", "C₆H₁₂"], ["Công thức phân tử của m-Xylene là", "C₈H₁₀", "C₉H₁₂", "C₆H₁₂", "C₈H₁₈"], ["Hydrocarbon có công thức phân tử CH₄ là", "Methane", "2,2-Dimethylpropane", "Butane", "2-Methylbutane"], ["Gốc phenyl có công thức là", "C₆H₅-", "CH₃-", "CH₂=CH-CH₂-", "(CH₃)₂CH-"], ["Hydrocarbon có công thức phân tử C₃H₆ là", "Propene", "But-1-ene", "2-Methylpropene", "Ethylene"], ["Công thức phân tử của Butane là", "C₄H₁₀", "C₅H₁₂", "C₈H₁₀", "C₁₀H₈"], ["Hydrocarbon có công thức phân tử C₁₀H₈ là", "Naphthalene", "m-Xylene", "o-Xylene", "Styrene"], ["Công thức phân tử của Ethylene là", "C₂H₄", "C₃H₄", "C₅H₈", "C₆H₆"], ["Gốc vinyl có công thức là", "CH₂=CH-", "CH₂=CH-CH₂-", "CH₃-", "C₆H₅-CH₂-"], ["Công thức phân tử của But-1-ene là", "C₄H₈", "C₇H₈", "C₅H₈", "C₄H₆"], ["Hydrocarbon có công thức phân tử C₃H₈ là", "Propane", "Butane", "2,2,4-Trimethylpentane", "2,2-Dimethylpropane"], ["Công thức phân tử của Benzene là", "C₆H₆", "C₄H₆", "C₃H₄", "C₂H₆"], ["Gốc propyl có công thức là", "CH₃-CH₂-CH₂-", "CH₃-", "CH₂=CH-", "(CH₃)₂CH-"], ["Công thức phân tử của Propene là", "C₃H₆", "C₄H₆", "C₇H₈", "C₈H₈"]]}, "all": {"name": "Tổng hợp", "q": [["Alkane là những hydrocarbon no, mạch hở, có công thức chung là", "CₙH₂ₙ₊₂ (n ≥ 1)", "CₙH₂ₙ (n ≥ 2)", "CₙH₂ₙ₋₂ (n ≥ 2)", "CₙH₂ₙ₋₆ (n ≥ 6)"], ["Số đồng phân cấu tạo tương ứng với công thức phân tử C₄H₁₀ là", "2", "1", "3", "4"], ["Số đồng phân cấu tạo tương ứng với công thức phân tử C₅H₁₂ là", "3", "1", "2", "4"], ["Dãy nào sau đây chỉ gồm các chất thuộc dãy đồng đẳng của alkane?", "CH₄, C₂H₆, C₄H₁₀, C₅H₁₂", "C₂H₂, C₃H₄, C₄H₆, C₅H₈", "CH₄, C₂H₂, C₃H₄, C₄H₁₀", "C₂H₆, C₃H₈, C₅H₁₀, C₆H₁₂"], ["Tên gọi của chất có công thức C₃H₈ là", "Propane", "Methane", "Butane", "Pentane"], ["Nhóm nguyên tử CH₃- có tên là", "Methyl", "Ethyl", "Propyl", "Butyl"], ["Nhóm nguyên tử CH₃CH₂- có tên là", "Ethyl", "Methyl", "Propyl", "Butyl"], ["Methane tan ít trong dung môi nào sau đây?", "Nước", "Benzene", "Hexane", "Octane"], ["Đặc điểm nào sau đây là của hydrocarbon no?", "Chỉ có liên kết đơn", "Chỉ có liên kết đôi", "Có ít nhất một vòng no", "Có ít nhất một liên kết đôi"], ["Ở điều kiện thường alkane nào sau đây ở thể khí?", "Neopentane", "Hexane", "Heptane", "Pentane"], ["Phản ứng đặc trưng của alkane là", "Phản ứng thế", "Phản ứng tách", "Phản ứng cộng", "Phản ứng oxi hóa"], ["Cho methane tác dụng với khí chlorine (ánh sáng) theo tỉ lệ mol tương ứng 1:2, sau phản ứng sản phẩm hữu cơ thu được là", "CH₂Cl₂", "CH₃Cl", "CHCl₃", "CCl₄"], ["Các alkane không tham gia loại phản ứng nào?", "Phản ứng cộng", "Phản ứng thế", "Phản ứng tách", "Phản ứng cháy"], ["Phản ứng của alkane với Cl₂ (ánh sáng) được gọi là phản ứng", "Halogen hóa", "Hydrogen hóa", "Hydrate hóa", "Oxi hóa"], ["Điều kiện tối thiểu trong phản ứng thế nguyên tử hydrogen của trong alkane bằng nguyên tử halogen là", "Chiếu sáng hoặc đun nóng", "Bóng tối, nhiệt độ thường", "Bóng tối, 25⁰C", "Nhiệt độ cao"], ["Xăng là hỗn hợp của hai chất nào dưới đây", "Heptane và isooctane", "Methane và ethane", "Propane và butane", "Heptane và octane"], ["LPG (Liquefied Petroleum Gas) thương phẩm chứa chất nào sau đây", "Propane và butane", "Methane và ethane", "Heptane và octane", "Heptane và isooctane"], ["Trong phân tử 2, 2, 4 - trimethylpentane có bao nhiêu nguyên tử hydrogen?", "18", "8", "12", "16"], ["Tên của alkane nào sau đây không đúng?", "3 - methyl butane", "2 - methyl butane", "2, 2 - dimethyl butane", "2, 3 - dimethyl butane"], ["Công thức cấu tạo thu gọn của 2,2-dimethylpropane là", "(CH₃)₄C", "(CH₃)₂CHCH₂CH₃", "CH₃CH₂CH₂CH₂CH₃", "CH₃CH₂CH(CH₃)₂"], ["Hợp chất 2,3-dimetylbutane có thể tạo thành bao nhiêu gốc hóa trị I?", "2 gốc", "6 gốc", "4 gốc", "5 gốc"], ["Hợp chất hữu cơ X có tên gọi là: 2 - chloro - 3 - methylpentane. Công thức cấu tạo của X là", "CH₃CH(Cl)CH(CH₃)CH₂CH₃", "CH₃CH₂CH(Cl)CH(CH₃)₂", "CH₃CH₂CH(CH₃)CH₂CH₂Cl", "CH₃CH(Cl)CH₃CH(CH₃)CH₃"], ["Phản ứng thế giữa 2, 3-dimethylbutane với Cl₂ (tỉ lệ 1:1) cho mấy sản phẩm thế?", "2", "3", "4", "5"], ["Iso-hexane tác dụng với chlorine (có chiếu sáng) có thể tạo tối đa bao nhiêu dẫn xuất monochloro?", "5", "3", "4", "6"], ["Công thức phân tử chung của alkene là", "CₙH₂ₙ(n≥2)", "CₙH₂ₙ(n≥1)", "CₙH₂ₙ(n≥4)", "CₙH₂ₙ(n≥3)"], ["Công thức phân tử chung của alkyne là", "CₙH₂ₙ₋₂(n≥2)", "CₙH₂ₙ₋₂(n≥1)", "CₙH₂ₙ(n≥4)", "CₙH₂ₙ₊₂(n≥2)"], ["Tên thay thế alkene có công thức C₂H₄", "Ethene", "Ethane", "Ethyne", "Ethylene"], ["Tên thường alkyne có công thức C₂H₂", "Acetylene", "Ethene", "Ethyne", "Ethylene"], ["Tên thay thế alkene có công thức CH₂=CH-CH₃", "Propene", "Propane", "Propyne", "Propylene"], ["Tên thay thế alkene có công thức CH₂=CH-CH₂ - CH₃", "But-1-ene", "But-2-ene", "But-1-yne", "But-2-yne"], ["Chất nào sau đây không có đồng phân hình học?", "(CH₃)₂C=CHCH₃", "CH₃CH=CHCH₃", "CH₃CH=CHCH(CH₃)₂", "(CH₃)₂CHCH=CHCH(CH₃)₂"], ["Ứng với công thức phân tử C₅H₈ có bao nhiêu alkyne là đồng phân cấu tạo của nhau?", "3", "2", "5", "4"], ["Trong phân tử ethylene các nguyên tử carbon và hydrogen", "Thuộc cùng một mặt phẳng", "Thuộc cùng một đường thẳng", "Không thuộc cùng một mặt phẳng", "Thuộc cùng một góc"], ["Phản ứng đặc trưng của alkene là", "Phản ứng cộng", "Phản ứng tách", "Phản ứng thế", "Phản ứng oxi hóa"], ["Để phân biệt giữa ethane và ethene , dùng phản ứng nào là thuận tiện nhất?", "Phản ứng với nước bromine", "Phản ứng đốt cháy", "Phản ứng cộng với H₂", "Phản ứng trùng hợp"], ["Số đồng phân cấu tạo alkene của C₄H₈ là", "3", "4", "6", "5"], ["Số đồng phân alkene của C₄H₈ là", "4", "7", "6", "5"], ["C₄H₆ có bao nhiêu đồng phân alkyne", "2", "5", "3", "4"], ["Có bao nhiêu đồng phân alkyne C₅H₈ tác dụng được với dung dịch AgNO₃/NH₃ tạo kết tủa", "2", "3", "4", "1"], ["Khi cho ethene tác dụng với hydrogen có xúc tác Ni sản phẩm thu được có tên gọi là", "Ethane", "Ethyne", "Ethene", "Methane"], ["Dẫn khí ethene qua dung dịch bromine thấy dung dịch bị mất màu. Sản phẩm tạo ra là chất nào", "CH₂Br-CH₂Br", "CH₃-CH₂Br", "CH₃-CHBr₂", "CHBr₂-CHBr₂"], ["Dẫn khí ethyne qua dung dịch bromine thấy dung dịch bị mất màu. Sản phẩm tạo ra là chất nào", "CHBr₂-CHBr₂", "CH₃-CH₂Br", "CH₂Br-CH₂Br", "CH₃-CHBr₂"], ["But-1-ene tác dụng với HBr tạo ra sản phẩm chính có công thức cấu tạo nào sau đây?", "CH₃CH₂CHBrCH₃", "CH₃CHBrCHBrCH₃", "CH₃CH₂CH₂CH₂Br", "BrCH₂CH₂CH₂CH₂Br"], ["Khi cho ethene tác dụng với nước, xúc tác H₃PO₄ sản phẩm thu được có tên gọi là", "Ethyl alcohol", "Propyl alcohol", "Ethyl", "Ethane"], ["Khi cho ethyne tác dụng với nước, Hg²⁺, H₂SO₄, t⁰ sản phẩm thu được có tên gọi là", "Ethanal", "Propyl alcohol", "Ethyl alcohol", "Ethane"], ["Khi cho propylene tác dụng với dung dịch bromine sản phẩm thu được có tên gọi là", "1,2-dibromopropane", "1,1-dibromporopane", "2-bromopropane", "1-bromopropane"], ["Khi cho propyne tác dụng với dung dịch bromine dư sản phẩm chính thu được có tên gọi là", "1,1,2,2-tetrabromopropane", "1,2-dibromopropane", "2-bromopropane", "1-bromopropane"], ["Khi cho propyne tác dụng với HBr (tỉ lệ mol 1:1) sản phẩm chính thu được có tên gọi là", "2-bromopropene", "1,2-dibromopropane", "1,1,2,2-tetrabromporopane", "1-bromopropane"], ["Khi cho propyne tác dụng với HBr (tỉ lệ mol 1:2) sản phẩm chính thu được có tên gọi là", "2,2-dibromopropane", "1,2-dibromopropane", "1,1,2,2-tetrabromporopane", "2-bromopropene"], ["Khi cho propyne tác dụng với H₂O sản phẩm chính thu được có công thức", "CH₃-CO-CH₃", "CH₂=C(OH)-CH₃", "CH₃CH₂CHO", "CH₃COOCH₃"], ["Công thức chung của alkylbenzen là", "CₙH₂ₙ₋₆ (n≥6)", "CₙH₂ₙ (n≥2)", "CₙH₂ₙ (n≥3)", "CₙH₂ₙ₋₆ (n≥5)"], ["Chất nào sau đây thuộc dãy đồng đẳng của benzene?", "C₆H₅-CH₂-CH₃", "C₆H₅-C≡CH", "C₆H₅-CH=CH₂", "C₆H₅Cl"], ["Styrene có công thức phân tử C₈H₈ và có công thức cấu tạo: C₆H₅CH=CH₂. Khẳng định nào sau đây là đúng", "Styrene là hydrocarbon thơm", "Styrene là đồng đẳng của benzen", "Styrene là đồng đẳng của ethylene", "Styrene là hydrocarbon không no"], ["Alkylbenzene là hydrocarbon có chứa", "Gốc alkyl và một vòng benzene", "Vòng benzene", "Gốc alkyl và vòng benzene", "Gốc alkyl và hai vòng benzene"], ["Gốc C₆H₅–CH₂– và gốc C₆H₅– có tên gọi là", "Benzyl và phenyl", "Phenyl và benzyl", "Vinyl và anlyl", "Anlyl và vinyl"], ["Chất nào sau đây là chất rắn, màu trắng?", "Naphthalene", "Benzene", "Toluene", "Styrene"], ["Phản ứng chứng minh tính chất no; không no của benzene lần lượt là", "Thế, cộng", "Cộng, nitro hóa", "Cháy, cộng", "Cộng, bromine hoá"], ["Phản ứng của benzene với các chất nào sau đây gọi là phản ứng nitro hóa?", "HNO₃ đặc/H₂SO₄ đặc", "HNO₃ đậm đặc", "HNO₃ loãng/H₂SO₄ đặc", "HNO₂ đặc/H₂SO₄ đặc"], ["Benzene tác dụng được với chất nào sau đây ở điều kiện thích hợp?", "Br₂/FeBr₃, t°", "Dung dịch Br₂", "NaCl khan", "Dung dịch NaOH"], ["Benzene phản ứng được với tất cả nhóm chất nào sau đây", "H₂,Cl₂, HNO₃ đặc ( xt H₂SO₄)", "O₂, Cl₂, HBr", "dung dịch Br₂, H₂, Cl₂", "H₂, KMnO₄,C₂H₅OH"], ["Ứng với công thức C₈H₁₀ có bao nhiêu đồng phân hydrocarbon thơm", "4", "2", "1", "3"], ["Styrene cộng với H₂ (dư) có xúc tác Ni, t° thì sản phẩm là", "Ethylcyclohexane", "Ethylbenzene", "Methylcyclohexane", "Vinyl cyclohexane"], ["Sản phẩm tạo thành khi cho benzene tác dụng với HNO₃ đặc có H₂SO₄ đ; t⁰ ( tỉ lệ mol 1:1), là", "Nitrobenzene", "o-dinitrobenzene", "m-dinitrobenzene", "p-dinitrobenzene"], ["A có công thức phân tử là C₈H₈, tác dụng với dung dịch KMnO₄ ở nhiệt độ thường tạo ra alcohol 2 chức. 1 mol A tác dụng tối đa với", "4 mol H₂; 1 mol bromine", "3 mol H₂; 1 mol bromine", "3 mol H₂; 3 mol bromine", "4 mol H₂; 4 mol bromine"], ["Chất nào sau đây khi đun nóng với dung dịch KMnO₄/H₂SO₄ tạo thành hợp chất hữu cơ đơn chức?", "C₆H₅CH₃", "m-CH₃C₆H₄CH₃", "o-CH₃C₆H₄CH₃", "p-CH₃C₆H₄CH₃"], ["Để phân biệt styrene và phenylacetylene chỉ cần dùng chất nào sau đây?", "Dung dịch AgNO₃/NH₃", "Nước bromine", "Dung dịch KMnO₄", "Khí oxygen dư"], ["Thuốc thử phân biệt but-1-yne và but-2-yne là", "dung dịch AgNO₃/NH₃", "nước bromine", "dung dịch KMnO₄", "dung dịch NaOH"], ["Ở điều kiện thường, chất làm mất màu nước bromine là", "ethylene", "methane", "benzene", "toluene"], ["Dẫn acetylene vào dung dịch AgNO₃/NH₃ thấy", "kết tủa màu vàng", "kết tủa màu trắng", "dung dịch hóa xanh", "không có hiện tượng"], ["Khí dùng để kích thích quả mau chín là", "ethylene", "methane", "acetylene", "propane"], ["Khí dùng trong đèn xì để hàn, cắt kim loại là", "acetylene", "methane", "ethylene", "butane"], ["Sản phẩm chính khi cộng HBr vào propene là", "2-bromopropane", "1-bromopropane", "1,2-dibromopropane", "propane"], ["Chất có đồng phân hình học là", "but-2-ene", "but-1-ene", "2-methylpropene", "propene"], ["Alkane ở thể khí trong điều kiện thường là", "butane", "hexane", "pentane", "octane"], ["Trùng hợp ethylene thu được", "polyethylene (PE)", "PVC", "polystyrene (PS)", "cao su buna"], ["Thành phần chính của khí thiên nhiên là", "methane", "ethane", "propane", "butane"], ["Đun toluene với dung dịch KMnO₄, nhóm methyl bị oxi hóa thành muối của", "benzoic acid", "acetic acid", "phenol", "benzaldehyde"], ["Công thức chung của dãy đồng đẳng benzene là", "CₙH₂ₙ₋₆ (n ≥ 6)", "CₙH₂ₙ₋₂ (n ≥ 2)", "CₙH₂ₙ (n ≥ 2)", "CₙH₂ₙ₊₂ (n ≥ 1)"], ["Điều kiện phản ứng: Thế chlorine vào alkane", "ánh sáng hoặc đun nóng", "Br₂, xúc tác FeBr₃, đun nóng", "HNO₃ đặc, H₂SO₄ đặc", "dung dịch AgNO₃ trong NH₃"], ["Điều kiện phản ứng: Cracking alkane", "nhiệt độ cao, có xúc tác", "Br₂, xúc tác FeBr₃, đun nóng", "HNO₃ đặc, H₂SO₄ đặc", "ánh sáng tử ngoại, đun nóng"], ["Điều kiện phản ứng: Cộng H₂ vào alkyne tạo alkene", "xúc tác Lindlar, đun nóng", "nhiệt độ cao, có xúc tác", "dung dịch AgNO₃ trong NH₃", "HNO₃ đặc, H₂SO₄ đặc"], ["Điều kiện phản ứng: Cộng H₂ hoàn toàn vào alkene, alkyne", "xúc tác Ni, đun nóng", "Br₂, xúc tác FeBr₃, đun nóng", "ánh sáng tử ngoại, đun nóng", "HNO₃ đặc, H₂SO₄ đặc"], ["Điều kiện phản ứng: Thế bromine vào vòng benzene", "Br₂, xúc tác FeBr₃, đun nóng", "dung dịch AgNO₃ trong NH₃", "nhiệt độ cao, có xúc tác", "ánh sáng hoặc đun nóng"], ["Điều kiện phản ứng: Nitro hóa benzene", "HNO₃ đặc, H₂SO₄ đặc", "xúc tác Ni, đun nóng", "xúc tác Lindlar, đun nóng", "nhiệt độ cao, có xúc tác"], ["Điều kiện phản ứng: Cộng chlorine vào benzene", "ánh sáng tử ngoại, đun nóng", "ánh sáng hoặc đun nóng", "Br₂, xúc tác FeBr₃, đun nóng", "dung dịch AgNO₃ trong NH₃"], ["Điều kiện phản ứng: Nhận biết alk-1-yne", "dung dịch AgNO₃ trong NH₃", "Br₂, xúc tác FeBr₃, đun nóng", "xúc tác Ni, đun nóng", "HNO₃ đặc, H₂SO₄ đặc"], ["Công thức phân tử của Naphthalene là", "C₁₀H₈", "C₆H₁₂", "C₄H₁₀", "C₉H₁₂"], ["Công thức phân tử của 2-Methylpropene là", "C₄H₈", "C₅H₈", "C₄H₆", "C₃H₆"], ["Công thức phân tử của Styrene là", "C₈H₈", "C₅H₈", "C₂H₂", "C₂H₄"], ["Công thức phân tử của 2-Methylbuta-1,3-diene là", "C₅H₈", "C₂H₆", "C₂H₄", "C₆H₆"], ["Hydrocarbon có công thức phân tử C₂H₆ là", "Ethane", "Butane", "Hexane", "2,2,4-Trimethylpentane"], ["Công thức phân tử của o-Xylene là", "C₈H₁₀", "C₆H₁₂", "C₄H₁₀", "C₆H₁₄"], ["Hydrocarbon có công thức phân tử C₈H₈ là", "Styrene", "o-Xylene", "m-Xylene", "Ethylbenzene"], ["Hydrocarbon có công thức phân tử C₂H₄ là", "Ethylene", "Propene", "trans-But-2-ene", "cis-But-2-ene"], ["Hydrocarbon có công thức phân tử C₉H₁₂ là", "Cumene", "m-Xylene", "Naphthalene", "Benzene"], ["Hydrocarbon có công thức phân tử C₆H₁₂ là", "Cyclohexane", "Pentane", "2-Methylpropane", "Butane"], ["Công thức phân tử của trans-But-2-ene là", "C₄H₈", "C₆H₆", "C₂H₆", "C₇H₈"], ["Công thức phân tử của Acetylene là", "C₂H₂", "C₂H₄", "C₃H₈", "C₂H₆"], ["Công thức phân tử của Pentane là", "C₅H₁₂", "C₆H₁₄", "C₄H₁₀", "C₉H₁₂"], ["Công thức phân tử của 2-Methylpropane là", "C₄H₁₀", "C₆H₁₂", "C₅H₁₂", "C₈H₁₀"], ["Hydrocarbon có công thức phân tử C₇H₈ là", "Toluene", "o-Xylene", "Styrene", "Ethylbenzene"], ["Công thức phân tử của Toluene là", "C₇H₈", "C₃H₆", "C₈H₈", "C₆H₆"], ["Hydrocarbon có công thức phân tử C₆H₁₄ là", "Hexane", "2,2,4-Trimethylpentane", "Ethane", "2-Methylbutane"], ["Công thức phân tử của Methane là", "CH₄", "C₄H₈", "C₅H₈", "C₃H₈"], ["Công thức phân tử của Hexane là", "C₆H₁₄", "C₆H₁₂", "C₁₀H₈", "C₉H₁₂"], ["Công thức phân tử của 2,2,4-Trimethylpentane là", "C₈H₁₈", "C₁₀H₈", "C₆H₁₄", "C₆H₁₂"], ["Công thức phân tử của Cumene là", "C₉H₁₂", "C₆H₁₄", "C₄H₁₀", "C₈H₁₀"], ["Gốc benzyl có công thức là", "C₆H₅-CH₂-", "CH₃-", "CH₂=CH-", "CH₂=CH-CH₂-"], ["Công thức phân tử của Ethane là", "C₂H₆", "C₈H₈", "C₅H₈", "C₃H₆"], ["Gốc ethyl có công thức là", "C₂H₅-", "CH₂=CH-CH₂-", "CH₃-CH₂-CH₂-", "C₆H₅-"], ["Hydrocarbon có công thức phân tử C₆H₆ là", "Benzene", "Toluene", "Naphthalene", "o-Xylene"], ["Công thức phân tử của Ethylbenzene là", "C₈H₁₀", "C₄H₁₀", "C₅H₁₂", "C₁₀H₈"], ["Công thức phân tử của Propane là", "C₃H₈", "C₅H₈", "C₇H₈", "C₄H₆"], ["Gốc allyl có công thức là", "CH₂=CH-CH₂-", "C₂H₅-", "CH₂=CH-", "CH₃-CH₂-CH₂-"], ["Công thức phân tử của Propyne là", "C₃H₄", "C₇H₈", "C₃H₈", "C₈H₈"], ["Công thức phân tử của But-1-yne là", "C₄H₆", "C₅H₈", "C₂H₂", "C₂H₆"], ["Công thức phân tử của 2,2-Dimethylpropane là", "C₅H₁₂", "C₆H₁₂", "C₉H₁₂", "C₈H₁₈"], ["Công thức phân tử của cis-But-2-ene là", "C₄H₈", "C₃H₄", "C₈H₈", "C₃H₆"], ["Công thức phân tử của Buta-1,3-diene là", "C₄H₆", "C₅H₈", "C₄H₈", "C₂H₂"], ["Hydrocarbon có công thức phân tử C₂H₂ là", "Acetylene", "But-1-yne", "Propyne", "But-2-yne"], ["Gốc isopropyl có công thức là", "(CH₃)₂CH-", "C₆H₅-CH₂-", "CH₃-", "C₂H₅-"], ["Công thức phân tử của But-2-yne là", "C₄H₆", "C₇H₈", "C₈H₈", "C₂H₆"], ["Hydrocarbon có công thức phân tử C₃H₄ là", "Propyne", "But-2-yne", "Acetylene", "But-1-yne"], ["Hydrocarbon có công thức phân tử C₈H₁₈ là", "2,2,4-Trimethylpentane", "2,2-Dimethylpropane", "2-Methylbutane", "2-Methylpropane"], ["Công thức phân tử của Cyclohexane là", "C₆H₁₂", "C₁₀H₈", "C₆H₁₄", "C₉H₁₂"], ["Hydrocarbon có công thức phân tử C₅H₈ là", "2-Methylbuta-1,3-diene", "2-Methylpropene", "Propyne", "2-Methylbutane"], ["Gốc methyl có công thức là", "CH₃-", "CH₂=CH-CH₂-", "CH₃-CH₂-CH₂-", "C₆H₅-CH₂-"], ["Công thức phân tử của 2-Methylbutane là", "C₅H₁₂", "C₆H₁₂", "C₆H₁₄", "C₈H₁₈"], ["Công thức phân tử của p-Xylene là", "C₈H₁₀", "C₅H₁₂", "C₄H₁₀", "C₆H₁₂"], ["Công thức phân tử của m-Xylene là", "C₈H₁₀", "C₉H₁₂", "C₆H₁₂", "C₈H₁₈"], ["Hydrocarbon có công thức phân tử CH₄ là", "Methane", "2,2-Dimethylpropane", "Butane", "2-Methylbutane"], ["Gốc phenyl có công thức là", "C₆H₅-", "CH₃-", "CH₂=CH-CH₂-", "(CH₃)₂CH-"], ["Hydrocarbon có công thức phân tử C₃H₆ là", "Propene", "But-1-ene", "2-Methylpropene", "Ethylene"], ["Công thức phân tử của Butane là", "C₄H₁₀", "C₅H₁₂", "C₈H₁₀", "C₁₀H₈"], ["Hydrocarbon có công thức phân tử C₁₀H₈ là", "Naphthalene", "m-Xylene", "o-Xylene", "Styrene"], ["Công thức phân tử của Ethylene là", "C₂H₄", "C₃H₄", "C₅H₈", "C₆H₆"], ["Gốc vinyl có công thức là", "CH₂=CH-", "CH₂=CH-CH₂-", "CH₃-", "C₆H₅-CH₂-"], ["Công thức phân tử của But-1-ene là", "C₄H₈", "C₇H₈", "C₅H₈", "C₄H₆"], ["Hydrocarbon có công thức phân tử C₃H₈ là", "Propane", "Butane", "2,2,4-Trimethylpentane", "2,2-Dimethylpropane"], ["Công thức phân tử của Benzene là", "C₆H₆", "C₄H₆", "C₃H₄", "C₂H₆"], ["Gốc propyl có công thức là", "CH₃-CH₂-CH₂-", "CH₃-", "CH₂=CH-", "(CH₃)₂CH-"], ["Công thức phân tử của Propene là", "C₃H₆", "C₄H₆", "C₇H₈", "C₈H₈"]]}, "mine": {"name": "Của tôi", "q": []}};
+</script>
+<script type="text/x-run">
+{
+const WEB=true; // bản gửi link cho học sinh đổi thành true
+const $=i=>document.getElementById(i),TAU=Math.PI*2,PI=Math.PI;
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),lerp=(a,b,t)=>a+(b-a)*t,rnd=(a,b)=>a+Math.random()*(b-a),ri=(a,b)=>Math.floor(rnd(a,b+1));
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=ri(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
+const store={get(k,d){try{const v=localStorage.getItem('cqh:'+k);return v==null?d:JSON.parse(v)}catch{return d}},set(k,v){try{localStorage.setItem('cqh:'+k,JSON.stringify(v))}catch{}}};
+const calm=matchMedia('(prefers-reduced-motion:reduce)');
+const nf=n=>n.toLocaleString('vi-VN');
+const FONT='"Be Vietnam Pro",system-ui,sans-serif',INK='#2e0a20',PINK='#cc0f60';
+let dpr=Math.min(window.devicePixelRatio||1,2);
+document.fonts?.load('800 20px "Be Vietnam Pro"','Đáp ứng ệ');
+
+/* ---------- Hình trái cây, bong bóng, bàn tay (vẽ trong ô đơn vị bán kính 1) ---------- */
+const disc=(x,a,b,r,f)=>{x.fillStyle=f;x.beginPath();x.arc(a,b,r,0,TAU);x.fill()};
+const oval=(x,a,b,w,h,t,f)=>{x.fillStyle=f;x.beginPath();x.ellipse(a,b,w,h,t,0,TAU);x.fill()};
+const leaf=(x,a,b,len,t,f,vein)=>{x.save();x.translate(a,b);x.rotate(t);x.fillStyle=f;x.beginPath();x.moveTo(0,0);x.quadraticCurveTo(len*.5,-len*.42,len,0);x.quadraticCurveTo(len*.5,len*.42,0,0);x.fill();if(vein){x.strokeStyle=vein;x.lineWidth=.035;x.beginPath();x.moveTo(.04,0);x.lineTo(len*.8,0);x.stroke()}x.restore()};
+const circ=x=>{x.beginPath();x.arc(0,0,1,0,TAU)};
+// một khối: nền, chi tiết, mảng tối phía dưới phải, viền sáng trên trái
+const body=(x,path,base,detail)=>{x.save();path(x);x.clip();x.fillStyle=base;x.fillRect(-2,-2,4,4);detail?.(x);
+ x.fillStyle='rgba(60,0,50,.24)';x.beginPath();x.rect(-2,-2,4,4);x.arc(-.2,-.2,1.04,0,TAU,true);x.fill('evenodd');
+ x.strokeStyle='rgba(255,255,255,.6)';x.lineWidth=.08;x.lineCap='round';x.beginPath();x.arc(0,0,.8,PI*1.08,PI*1.36);x.stroke();x.beginPath();x.arc(0,0,.8,PI*1.43,PI*1.46);x.stroke();x.restore()};
+const seeds=(x,n,r0,r1,s,f)=>{for(let i=0;i<n;i++){const r=lerp(r0,r1,Math.sqrt((i+.5)/n)),a=i*2.39996;oval(x,Math.cos(a)*r,Math.sin(a)*r,s,s*.6,a,f)}};
+const wedges=(x,n,r,gap,f)=>{for(let i=0;i<n;i++){const a=i/n*TAU,b=a+TAU/n,m=(a+b)/2;x.fillStyle=f;x.beginPath();x.moveTo(Math.cos(m)*gap*1.6,Math.sin(m)*gap*1.6);x.arc(0,0,r,a+gap,b-gap);x.closePath();x.fill()}};
+const mango=x=>{x.beginPath();x.moveTo(-.3,-.92);x.bezierCurveTo(.45,-1.15,1.12,-.5,.96,.2);x.bezierCurveTo(.82,.86,.2,1.05,-.32,.9);x.bezierCurveTo(-.9,.72,-1.08,.1,-.92,-.35);x.bezierCurveTo(-.82,-.66,-.62,-.84,-.3,-.92)};
+const FRUIT={
+melon:{juice:'#f43b50',out(x){body(x,circ,'#3bb75c',x=>{x.strokeStyle='#14733b';x.lineWidth=.17;for(let k=-2;k<=2;k++){x.beginPath();x.moveTo(0,-1.05);for(let i=1;i<=8;i++){const v=i/8;x.lineTo(k*.5*Math.sin(v*PI)*1.02+(i%2?.06:-.06),-1+2*v)}x.lineJoin='round';x.stroke()}})},
+ in(x){disc(x,0,0,1,'#14733b');disc(x,0,0,.93,'#e6f8cd');disc(x,0,0,.83,'#f43b50');seeds(x,16,.25,.68,.07,'#3a1019')}},
+orange:{juice:'#ffa42e',out(x){leaf(x,.02,-.95,.62,-.5,'#4c9a35','#2f7022');body(x,circ,'#ff8d1c',x=>{for(let i=0;i<40;i++){const a=i*2.4,r=Math.sqrt(i/40);disc(x,Math.cos(a)*r,Math.sin(a)*r,.025,'rgba(170,60,0,.35)')}});disc(x,0,-.9,.09,'#3c7c2a')},
+ in(x){disc(x,0,0,1,'#ff8d1c');disc(x,0,0,.92,'#fff0d2');wedges(x,9,.83,.05,'#ffa42e')}},
+dragon:{juice:'#ff5fa6',out(x){for(let i=0;i<9;i++){const a=i/9*TAU-.5;leaf(x,Math.cos(a)*.78,Math.sin(a)*.78,.56,a+.35,i%2?'#8ecb46':'#b9d94c')}
+ body(x,circ,'#e61c7d',x=>{for(const[a,b,t]of[[-.5,-.42,-2],[.15,-.62,-1.3],[.6,-.1,-.4],[-.1,-.05,-1.7],[-.68,.2,-2.6],[.3,.42,.4],[-.3,.58,2.2],[.72,.55,.7]]){leaf(x,a,b,.5,t,'#ff66a8');leaf(x,a+Math.cos(t)*.24,b+Math.sin(t)*.24,.28,t,'#a9d64a')}})},
+ in(x){disc(x,0,0,1,'#e61c7d');disc(x,0,0,.87,'#fff8fb');seeds(x,70,.03,.8,.032,'#2a1020')}},
+mango:{juice:'#ffc938',out(x){leaf(x,-.28,-.9,.6,-.35,'#4c9a35','#2f7022');body(x,mango,'#ffb81f',x=>{const g=x.createLinearGradient(-.8,.9,.9,-.7);g.addColorStop(.3,'rgba(255,214,64,.9)');g.addColorStop(1,'#f2562f');x.fillStyle=g;x.fillRect(-2,-2,4,4)})},
+ in(x){disc(x,0,0,1,'#f2941b');disc(x,0,0,.92,'#ffcb3d');oval(x,0,0,.62,.4,0,'#f0a92a');oval(x,0,0,.5,.28,0,'#f8d480')}},
+steen:{juice:'#fff3ec',out(x){body(x,circ,'#6d2359',x=>disc(x,-.3,-.25,.55,'rgba(150,60,120,.5)'));for(const t of[-2.75,-2,-1.14,-.39])leaf(x,0,-.82,.56,t+.0,'#7fb93f','#4d8527');disc(x,0,-.88,.13,'#5f8f2f')},
+ in(x){disc(x,0,0,1,'#6d2359');disc(x,0,0,.88,'#b34985');wedges(x,6,.66,.07,'#fffaf3')}},
+guava:{juice:'#ff8d9d',out(x){leaf(x,.02,-.94,.6,-.55,'#3f8a2f','#286b1e');body(x,circ,'#b5dc4a',x=>{for(let i=0;i<22;i++){const a=i*2.4,r=Math.sqrt(i/22)*.95;disc(x,Math.cos(a)*r,Math.sin(a)*r,.03,'rgba(80,120,10,.4)')}});disc(x,0,-.91,.08,'#5c7a24')},
+ in(x){disc(x,0,0,1,'#9ccb38');disc(x,0,0,.92,'#f8ffdf');disc(x,0,0,.8,'#ff8d9d');disc(x,0,0,.46,'#ffb6bd');seeds(x,26,.1,.44,.045,'#fff0b8')}}};
+const KINDS=Object.keys(FRUIT);
+const bubbleArt=x=>{const g=x.createRadialGradient(-.15,-.2,.1,0,0,1);g.addColorStop(0,'rgba(255,255,255,.86)');g.addColorStop(.72,'rgba(255,255,255,.74)');g.addColorStop(1,'rgba(214,250,255,.62)');disc(x,0,0,.97,g);
+ for(const[c,a,b,r]of[['#ff8fc4',.1,1.3,.93],['#ffe06b',1.2,2.4,.93],['#7be8f2',2.3,3.6,.93],['#fff',3.4,6.5,.95]]){x.strokeStyle=c;x.lineWidth=.09;x.lineCap='round';x.beginPath();x.arc(0,0,r,a,b);x.stroke()}
+ x.strokeStyle='#fff';x.lineWidth=.12;x.beginPath();x.arc(0,0,.76,PI*1.1,PI*1.36);x.stroke();disc(x,-.16,-.78,.055,'#fff')};
+const cache=new Map();
+const mk=(r,f)=>{const c=document.createElement('canvas'),s=Math.max(8,Math.round(r*dpr));c.width=c.height=s*3.2;const x=c.getContext('2d');x.translate(s*1.6,s*1.6);x.scale(s,s);f(x);return c};
+const spr=(k,part,r)=>{const key=k+part+Math.round(r)+'@'+dpr;let c=cache.get(key);if(!c){if(cache.size>90)cache.clear();cache.set(key,c=mk(r,k==='bubble'?bubbleArt:FRUIT[k][part]))}return c};
+const put=(x,img,r)=>x.drawImage(img,-r*1.6,-r*1.6,r*3.2,r*3.2);
+// nửa quả sau khi chém: side -1 là nửa trên đường cắt
+const half=(x,k,r,ang,side)=>{x.save();x.rotate(ang);x.beginPath();x.rect(-r*2,side<0?-r*2:0,r*4,r*2);x.clip();x.rotate(-ang);put(x,spr(k,'out',r),r);x.restore();x.save();x.rotate(ang);x.scale(1,.34);put(x,spr(k,'in',r),r);x.restore()};
+// bàn tay: s = cỡ, pose = 'point' | 'pinch', p = độ chụm 0..1; gốc tọa độ ở đầu ngón (điểm ngắm)
+const hand=(x,s,pose,p=1)=>{const pt=pose==='point',tip=pt?[-.36,-1.1]:[-.9,-.12];
+ const I=pt?[[-.3,.1],[-.35,-.5],[-.36,-1.02]]:[[-.28,.1],[lerp(-.52,-.6,p),lerp(-.6,-.4,p)],[lerp(-.95,-.88,p),lerp(-.72,-.14,p)]];
+ const T=pt?[[-.4,.66],[-.52,.36],[-.14,.4]]:[[-.36,.66],[lerp(-.72,-.72,p),lerp(.5,.36,p)],[lerp(-1.02,-.88,p),lerp(.3,-.02,p)]];
+ const rest=pt?[[[-.02,-.1],[-.02,.3]],[[.22,-.06],[.22,.32]],[[.45,.04],[.43,.36]]]:[[[-.02,.05],[.04,-.5],[.02,-.95]],[[.22,.08],[.34,-.42],[.38,-.82]],[[.42,.2],[.62,-.14],[.72,-.46]]];
+ const line=(a,w,c)=>{x.strokeStyle=c;x.lineWidth=w;x.beginPath();a.forEach((q,i)=>i?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]));x.stroke()};
+ const palm=(g,c)=>{x.fillStyle=x.strokeStyle=c;x.lineWidth=.3+g;x.beginPath();x.moveTo(-.28,.14);x.lineTo(.4,.16);x.lineTo(.3,.86);x.lineTo(-.24,.86);x.closePath();x.stroke();x.fill()};
+ const all=(g,c)=>{line([[.03,.9],[.06,2.3]],.6+g,c);palm(g,c);rest.forEach((f,i)=>line(f,(i===2?.23:.27)+g,c));line(I,.28+g,c);line(T,.28+g,c)};
+ x.save();x.scale(s,s);x.translate(-tip[0],-tip[1]);x.lineCap=x.lineJoin='round';all(.12,INK);all(0,'#f3b58a');
+ if(pt)for(const a of[[[.1,-.1],[.1,.26]],[[.335,-.04],[.33,.3]],[[-.16,.02],[-.16,.2]]])line(a,.04,'#b8694a');
+ line(T,.36,INK);line(T,.28,'#f3b58a');if(pt)line([[-.3,.56],[-.36,.44]],.05,'#ffd9bd');
+ line([I[1].map((v,i)=>lerp(v,I[2][i],.2)-(i?0:.05)),I[2].map((v,i)=>v-(i?0:.05))],.05,'#ffd9bd');
+ line([[.05,1.42],[.06,2.5]],.86,INK);line([[.05,1.44],[.06,2.5]],.74,'#fff');x.restore()};
+// vệt chém thuôn dần, pts từ cũ đến mới
+const blade=(x,pts,w,c)=>{if(pts.length<2)return;const L=[],R=[];for(let i=0;i<pts.length;i++){const a=pts[Math.max(0,i-1)],b=pts[Math.min(pts.length-1,i+1)],d=Math.hypot(b.x-a.x,b.y-a.y)||1,k=w*(i/(pts.length-1))*.5,nx=-(b.y-a.y)/d*k,ny=(b.x-a.x)/d*k;L.push([pts[i].x+nx,pts[i].y+ny]);R.unshift([pts[i].x-nx,pts[i].y-ny])}x.fillStyle=c;x.beginPath();[...L,...R].forEach((p,i)=>i?x.lineTo(...p):x.moveTo(...p));x.fill()};
+
+/* ---------- Tranh trang đầu ---------- */
+const fitC=c=>{const r=c.getBoundingClientRect(),w=Math.round(r.width*dpr),h=Math.round(r.height*dpr);if(c.width!==w||c.height!==h){c.width=w;c.height=h}const x=c.getContext('2d');x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,r.width,r.height);return[x,r.width,r.height]};
+const at=(x,a,b,t,f)=>{x.save();x.translate(a,b);x.rotate(t);f();x.restore()};
+function artFruit(t){const[x,w,h]=fitC($('artFruit'));if(!w)return;const m=innerWidth<=620,s=m?Math.min(w*.17,h*.25):Math.min(w*.18,h*.25),cx=w*(m?.68:.63),cy=h*(m?.42:.37),b=k=>Math.sin(t*1.1+k)*s*.05;
+ x.fillStyle='#ffd454';x.beginPath();for(let i=0;i<14;i+=1){const a=i/14*TAU+.1;x.moveTo(cx,cy);x.arc(cx,cy,w+h,a,a+TAU/28)}x.fill();
+ at(x,w*.98,h*.9,.2,()=>put(x,spr('melon','out',s*1.35),s*1.35));at(x,w*.13,h*.16+b(1),-.3,()=>put(x,spr('orange','out',s*.62),s*.62));at(x,w*.93,h*.12+b(2),.3,()=>put(x,spr('steen','out',s*.55),s*.55));
+ const A=-.42,n=[Math.sin(A),-Math.cos(A)],g=s*.3;
+ for(let i=0;i<13;i++){const a=i*2.4+.4,d=s*(1.2+(i%4)*.22);disc(x,cx+Math.cos(a)*d*1.15,cy+Math.sin(a)*d,s*(.04+(i%3)*.025),'#e61c7d')}
+ at(x,cx+n[0]*g*1.5,cy+n[1]*g*1.5+b(0),-.14,()=>half(x,'dragon',s*1.15,A,-1));at(x,cx-n[0]*g*1.5,cy-n[1]*g*1.5+b(0),.12,()=>half(x,'dragon',s*1.15,A,1));
+ const P=[];for(let i=0;i<=16;i++){const v=i/16-.5;P.push({x:cx+Math.cos(A)*v*s*4.1,y:cy+Math.sin(A)*v*s*4.1+v*v*s*.5})}blade(x,P,s*.3,'#fff');
+ const e=P[16];at(x,e.x,e.y,.35,()=>hand(x,s*.62,'point'))}
+function artBubble(t){const[x,w,h]=fitC($('artBubble'));if(!w)return;const m=innerWidth<=620,s=m?Math.min(w*.17,h*.27):Math.min(w*.2,h*.27),cx=w*(m?.72:.64),cy=h*.42;
+ x.fillStyle='#4fd0de';x.beginPath();x.ellipse(w*.7,h*1.02,w*.75,h*.5,0,0,TAU);x.fill();x.fillStyle='#86e3ea';x.beginPath();x.ellipse(w*.95,h*1.12,w*.55,h*.42,0,0,TAU);x.fill();
+ for(const[a,b,r,k]of[[.12,.2,.62,0],[.3,.5,.28,1],[.9,.16,.5,2],[.96,.62,.8,3],[.42,.1,.3,4],[.62,.93,.34,5],[.2,.36,.16,6]]){const R=s*r;at(x,w*a+Math.sin(t*.7+k)*6,h*b+Math.cos(t*.9+k*2)*8,0,()=>put(x,spr('bubble','',R),R))}
+ at(x,cx,cy,0,()=>put(x,spr('bubble','',s*1.35),s*1.35));at(x,cx+s*.12,cy+s*.1,.06,()=>hand(x,s*.82,'pinch',.62+.38*Math.sin(t*1.6)))}
+function artDemo(t){const[x,w,h]=fitC($('demo'));if(!w)return;const fr=sel.mode==='fruit',R=h*.27,cx=w/2,cy=h*.46;x.fillStyle=fr?'#ffc21c':'#27bccd';x.fillRect(0,0,w,h);const u=calm.matches?.62:(t%2.6)/2.6;
+ if(fr){const A=-.3,v=clamp((u-.25)/.22,0,1),cut=u>.38,o=cut?Math.min(1,(u-.38)*5):0;
+  if(cut)for(const d of[-1,1])at(x,cx+d*Math.sin(A)*-o*R*.5,cy+d*Math.cos(A)*o*R*.5,d*.12*o,()=>half(x,'melon',R,A,d));else at(x,cx,cy,0,()=>put(x,spr('melon','out',R),R));
+  const P=[];for(let i=0;i<=12;i++){const q=clamp(v-(1-i/12)*.7,0,1);P.push({x:cx+(q-.5)*R*5*Math.cos(A),y:cy+(q-.5)*R*5*Math.sin(A)})}if(v>0&&u<.62)blade(x,P,R*.3,'#fff');
+  const e=P[12];at(x,e.x,e.y,.2,()=>hand(x,R*.8,'point'))}
+ else{const p=clamp((u-.2)/.25,0,1),pop=u>.45;if(!pop)at(x,cx,cy,0,()=>put(x,spr('bubble','',R*1.25),R*1.25));else{const o=clamp((u-.45)*4,0,1);x.globalAlpha=1-o;for(let i=0;i<12;i++){const a=i/12*TAU;disc(x,cx+Math.cos(a)*R*(1.2+o),cy+Math.sin(a)*R*(1.2+o),R*.1,'#fff')}x.globalAlpha=1}
+  at(x,cx,cy,.05,()=>hand(x,R*.85,'pinch',p))}}
+let artOn=true;
+const artLoop=ms=>{if(!artOn)return;const t=calm.matches?1:ms/1000;if($('how').open)artDemo(t);else{artFruit(t);artBubble(t)}if(!calm.matches)requestAnimationFrame(artLoop)};
+const wakeArt=()=>{artOn=true;cancelAnimationFrame(wakeArt.id);wakeArt.id=requestAnimationFrame(artLoop)};
+
+/* ---------- Lựa chọn ---------- */
+if(window.__DE)PACKS.de={name:__DE.ti,q:__DE.q};const saved=store.get('sel',{}),sel=Object.assign({mode:'fruit',pack:'b15',sec:10,n:10},saved);if(!PACKS[sel.pack])sel.pack='b15';if(window.__DE){sel.pack='de';if([5,10,15].includes(__DE.n))sel.n=__DE.n}
+function chips(id,name,list){$(id).replaceChildren(...list.map(([v,t])=>{const l=document.createElement('label'),i=document.createElement('input'),s=document.createElement('span');i.type='radio';i.name=name;i.id=name+v;i.value=v;i.checked=String(sel[name])===String(v);i.onchange=()=>{sel[name]=typeof sel[name]==='number'?+v:v;store.set('sel',sel);showBest();if(v==='mine'&&!PACKS.mine.q.length)openEditor()};s.textContent=t;l.append(i,s);return l}))}
+function showChips(){chips('cPack','pack',Object.entries(PACKS).map(([k,p])=>[k,k==='mine'&&p.q.length?`${p.name} (${p.q.length})`:p.name]));chips('cSec','sec',[[15,'15 giây'],[10,'10 giây'],[7,'7 giây']]);chips('cNum','n',[[5,'5'],[10,'10'],[15,'15']])}
+function showBest(){const b=['fruit','bubble'].map(m=>[m,ranks(m)[0]]).filter(e=>e[1]);$('best').textContent=b.length?'Đang dẫn đầu: '+b.map(([m,r])=>`${clean(r.n)} ${nf(r.s)} (${m==='fruit'?'Hoa Quả':'Bong Bóng'})`).join(', '):''}
+
+/* ---------- Bộ câu hỏi tự soạn ---------- */
+function parse(t){const qs=[],bad=[];t.replace(/\r/g,'').split(/\n\s*\n/).map(b=>b.split('\n').map(l=>l.trim()).filter(Boolean)).filter(b=>b.length).forEach((b,i)=>{const q=b[0],o=b.slice(1),k=o.findIndex(l=>l[0]==='*'),c=o.map(l=>l.replace(/^\*\s*/,''));
+ if(o.length<2||o.length>4)bad.push(`Câu ${i+1} cần 2 đến 4 đáp án`);else if(k<0)bad.push(`Câu ${i+1} chưa có dấu * ở đáp án đúng`);else if(o.filter(l=>l[0]==='*').length>1)bad.push(`Câu ${i+1} có nhiều hơn một dấu *`);else if(new Set(c).size<c.length)bad.push(`Câu ${i+1} có đáp án trùng nhau`);else qs.push([q,c[k],...c.filter((_,j)=>j!==k)])});return{qs,bad}}
+let mineText=store.get('mine',''),dbDoc=null,dbRead=false;
+const useMine=t=>{mineText=t;PACKS.mine.q=parse(t).qs;showChips();showBest()};
+function edCheck(){const r=parse($('src').value);$('edMsg').textContent=r.bad.length?r.bad.slice(0,2).join('. ')+'.':r.qs.length?`${r.qs.length} câu hợp lệ.`:'';$('edOk').disabled=!!r.bad.length||!r.qs.length;return r}
+function openEditor(){$('src').value=store.get('draft',null)??mineText;edCheck();$('editor').showModal()}
+$('edit').onclick=openEditor;$('src').oninput=()=>{store.set('draft',$('src').value);edCheck()};$('edX').onclick=()=>$('editor').close();
+$('editor').onclose=()=>{if(sel.pack==='mine'&&!PACKS.mine.q.length){sel.pack='b15';store.set('sel',sel);showChips();showBest()}};
+$('edOk').onclick=async()=>{const t=$('src').value;if(edCheck().bad.length)return;store.set('mine',t);store.set('draft',null);sel.pack='mine';store.set('sel',sel);useMine(t);
+ if(dbDoc&&dbRead){$('edOk').disabled=true;try{await dbDoc.set({text:t});$('editor').close()}catch{$('edMsg').textContent='Đã lưu trên máy này. Bạn chưa có quyền sửa bộ câu hỏi dùng chung của trang.'}$('edOk').disabled=false}else $('editor').close()};
+(async()=>{if(WEB)return;try{const db=await window.claude?.use?.('db');if(!db)return;scoreCol=db.collection('scores');scoreCol.orderBy('s','desc').limit(1000).onSnapshot(s=>{dbRows=s.docs.map(d=>({...d.data(),id:d.id}));showBest();drawBoard()},()=>{scoreCol=null});dbDoc=db.doc('packs/custom');dbDoc.onSnapshot(s=>{if(!s.metadata?.fromCache)dbRead=true;const t=s.exists?s.data()?.text:null;if(typeof t==='string'&&t&&t!==mineText){store.set('mine',t);useMine(t)}},()=>{})}catch{}})();
+
+/* ---------- Tên, bảng xếp hạng ----------
+   Một dòng: {n tên, p máy, m chế độ, k bộ đề, s điểm, o số câu đúng, q số câu, t giây trung bình} */
+const hash=s=>{let a=5381,b=52711;for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);a=(a*33^c)>>>0;b=(b*31+c)>>>0}return a.toString(36)+b.toString(36)};
+const clean=s=>String(s??'').normalize('NFC').replace(/[\u0000-\u001f<>]/g,'').replace(/\s+/g,' ').trim().slice(0,24);
+let PID=store.get('pid',null);if(!PID){PID=Math.random().toString(36).slice(2,10)+Date.now().toString(36);store.set('pid',PID)}
+const EX={sid:null,url:'',on:false,cfg:null,err:'',rows:[]};
+if(WEB){const u=new URLSearchParams(location.search),s=u.get('s')||'',d=u.get('d')||'';if(/^[\w-]{20,}$/.test(s)){EX.on=true;EX.sid=s;EX.url=apiUrl(s,d)}}
+function apiUrl(s,d){return'https://script.google.com/'+(/^[\w.-]+$/.test(d)?`a/macros/${d}/s/`:'macros/s/')+s+'/exec'}
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+async function call(url,body){const r=await fetch(url,body?{method:'POST',body:JSON.stringify(body)}:{cache:'no-store'});const j=JSON.parse(await r.text());if(!j.ok)throw Error(j.error||'server');return j}
+let dbRows=[],scoreCol=null,canWrite=null;
+const who=()=>clean($('who').value);
+const boardKey=()=>EX.on?'':[sel.pack==='mine'?'mine'+hash(mineText):sel.pack,sel.sec,sel.n].join(':');
+const better=(a,b)=>b.s-a.s||a.t-b.t;
+const pkey=r=>clean(r.n).toLowerCase()+'|'+r.p;
+function ranks(m,k=boardKey()){const all=EX.on?EX.rows:[...dbRows,...store.get('scores',[])],best=new Map();for(const r of all){if(r.m!==m||(!EX.on&&r.k!==k)||!clean(r.n)||!Number.isFinite(r.s))continue;const p=pkey(r),o=best.get(p);if(!o||better(r,o)<0)best.set(p,r)}return[...best.values()].sort(better)}
+// lưu điểm; trả về thứ hạng, hoặc ném lỗi nếu chưa gửi được
+async function saveScore(r){if(EX.on){let e;for(let i=0;i<4;i++){try{const j=await call(EX.url,{...r,u:r.u});EX.rows=j.board;return}catch(x){e=x;await wait(900*(i+1)+Math.random()*1800)}}throw e}
+ const old=ranks(r.m,r.k).find(o=>pkey(o)===pkey(r));if(old&&better(old,r)<=0)return;
+ const{u,...row}=r;if(scoreCol&&canWrite!==false){try{await scoreCol.doc(hash(r.k+'|'+r.m+'|'+pkey(r))).set({...row,at:Date.now()});return}catch(e){console.warn(e)}}
+ store.set('scores',[...store.get('scores',[]).filter(o=>!(o.k===r.k&&o.m===r.m&&pkey(o)===pkey(r))),row])}
+const faces={};const face=n=>{const k=KINDS[parseInt(hash(n.toLowerCase()).slice(0,5),36)%KINDS.length];return faces[k]??=mk(44,FRUIT[k].out).toDataURL()};
+let bMode='fruit',podKey='';
+const packName=()=>EX.on?EX.cfg?.pack:PACKS[sel.pack].name;
+const setText=()=>EX.on?EX.cfg?`${EX.cfg.round}: ${EX.cfg.pack}, ${EX.cfg.n} câu, ${EX.cfg.sec} giây mỗi câu`:EX.err||'Đang tải đề thi':`${packName()}, ${sel.n} câu, ${sel.sec} giây mỗi câu`;
+function drawBoard(){if(!$('board').open)return;const R=ranks(bMode),me=who().toLowerCase()+'|'+PID,el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e},pic=n=>{const i=el('img');i.src=face(n);i.alt='';return i};
+ $('bD').textContent=setText();
+ const sig=JSON.stringify([bMode,boardKey(),me,R.map(r=>[r.n,r.p,r.s,r.t])]);if(sig===podKey)return;podKey=sig;
+ $('pod').hidden=!R.length;$('pod').replaceChildren(...[1,0,2].map(i=>{const r=R[i],d=el('div');if(!r)return d;const b=el('b','',nf(r.s));b.append(el('small','','Hạng '+(i+1)));d.append(pic(r.n),el('span','',clean(r.n)),b);return d}));
+ $('rows').replaceChildren(...R.map((r,i)=>{const li=el('li',pkey(r)===me?'me':''),d=el('div');d.append(el('b','',clean(r.n)),el('small','',`${r.o}/${r.q} câu`+(r.o?`, ${(+r.t).toFixed(1).replace('.',',')} giây`:'')));li.append(el('em','',i+1),pic(r.n),d,el('i','',nf(r.s)));return li}));
+ $('bE').hidden=!!R.length;$('bE').textContent=EX.on&&!EX.cfg?EX.err||'Đang tải bảng xếp hạng.':'Chưa có ai ghi điểm. Chơi một lượt để mở bảng.';
+ const b=$('bX');b.hidden=EX.on||!R.length||canWrite===false;b.textContent='Xóa bảng này';b.dataset.ask=''}
+function openBoard(m){bMode=m||(EX.cfg?.mode!=='any'&&EX.cfg?.mode)||sel.mode;podKey='';
+ $('bM').hidden=!!EX.cfg&&EX.cfg.mode!=='any';$('bM').replaceChildren(...[['fruit','Hoa Quả'],['bubble','Bong Bóng']].map(([v,t])=>{const l=document.createElement('label'),i=document.createElement('input'),s=document.createElement('span');i.type='radio';i.name='bm';i.id='bm'+v;i.checked=v===bMode;i.onchange=()=>{bMode=v;drawBoard()};s.textContent=t;l.append(i,s);return l}));
+ if(!$('board').open)$('board').showModal();drawBoard();document.querySelector('#rows .me')?.scrollIntoView({block:'nearest'});if(EX.on)pull()}
+async function pull(){if(pull.busy)return;pull.busy=true;while($('board').open){if(!document.hidden)try{EX.rows=(await call(EX.url+'?a=board')).board;drawBoard()}catch(e){console.warn(e)}await wait(8000+Math.random()*2000)}pull.busy=false}
+$('openBoard').onclick=()=>openBoard();$('toBoard').onclick=()=>openBoard(G.mode);$('bOk').onclick=()=>$('board').close();$('board').onclick=e=>{if(e.target===$('board'))$('board').close()};$('board').onclose=()=>showBest();
+$('bX').onclick=async()=>{const b=$('bX'),k=boardKey(),m=bMode,R=ranks(m);if(!b.dataset.ask){b.dataset.ask=1;b.textContent=`Bấm lần nữa để xóa ${R.length} người`;return}b.disabled=true;
+ store.set('scores',store.get('scores',[]).filter(r=>!(r.k===k&&r.m===m)));for(const r of dbRows.filter(r=>r.k===k&&r.m===m))try{await scoreCol.doc(r.id).delete()}catch(e){console.warn(e)}b.disabled=false;podKey='';drawBoard()};
+$('who').value=store.get('who','');$('who').oninput=()=>store.set('who',$('who').value);$('who').onkeydown=e=>{if(e.key==='Enter')$('who').blur()};
+const needName=()=>{if(who())return false;$('note').hidden=false;$('note').textContent='Nhập tên trước để ghi điểm lên bảng xếp hạng.';$('note').scrollIntoView({block:'nearest'});$('who').focus();return true};
+(async()=>{if(WEB)return;try{const user=await window.claude?.use?.('user');canWrite=await user?.can('data.write')??null;if(canWrite===false)$('edit').hidden=true}catch{}})();
+// đề thi do thầy cô đặt trong Google Trang tính
+async function loadExam(){for(let i=0;i<3&&!EX.cfg;i++){try{const j=await call(EX.url);PACKS.mine.q=(j.qs||[]).map(q=>q.map(String));Object.assign(sel,{pack:j.cfg.packId,sec:j.cfg.sec,n:j.cfg.n});EX.cfg=j.cfg;EX.rows=j.board;if(j.cfg.packId==='mine'&&!PACKS.mine.q.length){EX.cfg=null;EX.err='Đề thi chưa có câu hỏi. Báo thầy cô kiểm tra lại.';break}}catch(e){console.warn(e);await wait(1500*(i+1))}}
+ if(!EX.cfg)EX.err||='Không tải được đề thi. Kiểm tra mạng rồi tải lại trang.';const c=EX.cfg;$('examT').textContent=c?c.round:EX.err;$('examD').textContent=c?`${c.pack}, ${c.n} câu, ${c.sec} giây mỗi câu`:'';
+ if(c&&c.mode!=='any'){$('goFruit').hidden=c.mode!=='fruit';$('goBubble').hidden=c.mode!=='bubble';document.querySelector('.modes').classList.add('one')}
+ showBest();drawBoard();if($('how').open){$('note').hidden=!!c;$('note').textContent=EX.err;$('byCam').disabled=$('byTouch').disabled=!c}}
+if(EX.on){document.querySelectorAll('.own').forEach(e=>e.hidden=true);$('exam').hidden=false;$('examT').textContent='Đang tải đề thi';$('nextP').hidden=true}
+
+/* ---------- Âm thanh ---------- */
+let AC=null,loud=store.get('loud',true);
+const wakeAC=()=>{try{AC??=new(window.AudioContext||window.webkitAudioContext)();AC.resume()}catch{}};
+const tone=(f0,f1,d,v=.18,type='sine',wait=0)=>{if(!AC||!loud)return;const t=AC.currentTime+wait,o=AC.createOscillator(),g=AC.createGain();o.type=type;o.frequency.setValueAtTime(f0,t);o.frequency.exponentialRampToValueAtTime(f1,t+d);g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g).connect(AC.destination);o.start(t);o.stop(t+d)};
+const swish=()=>{if(!AC||!loud)return;const n=AC.sampleRate*.16,b=AC.createBuffer(1,n,AC.sampleRate),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*(1-i/n);const s=AC.createBufferSource(),f=AC.createBiquadFilter(),g=AC.createGain();s.buffer=b;f.type='bandpass';f.frequency.setValueAtTime(3200,AC.currentTime);f.frequency.exponentialRampToValueAtTime(700,AC.currentTime+.16);g.gain.value=.5;s.connect(f).connect(g).connect(AC.destination);s.start()};
+const SFX={good(){tone(660,660,.12,.16,'triangle');tone(990,990,.22,.16,'triangle',.09)},bad(){tone(220,110,.28,.14,'sawtooth')},pop(){tone(420,1300,.09,.25)},tick(){tone(900,880,.05,.08,'square')},beep(){tone(520,520,.12,.14,'triangle')},end(){[523,659,784,1047].forEach((f,i)=>tone(f,f,.26,.14,'triangle',i*.11))}};
+const showSnd=()=>{$('sndW').style.opacity=loud?1:0;$('snd').setAttribute('aria-pressed',loud)};
+$('snd').onclick=()=>{loud=!loud;store.set('loud',loud);wakeAC();showSnd()};showSnd();
+
+/* ---------- Camera và nhận diện bàn tay ---------- */
+const HAND='https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4.1675469240/',NAMES={'hands_solution_simd_wasm_bin.wasm':['hands_solution_simd_wasm_bin.wasm',6026259,'application/wasm'],'hands_solution_packed_assets.data':['hands_solution_packed_assets.data',4326731],'hand_landmark_lite.tflite':['hand_landmark_lite.tflite',2071408],'hands.binarypb':['hands.binarypb',550]};
+const cam={v:$('cam'),stream:null,run:0,hands:null,loading:null,got:0,ok:false,seen:0,lm:null,size:0,dark:false};
+const TOTAL=Object.values(NAMES).reduce((s,f)=>s+f[1],0),urls={};
+const SRI={'https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4.1675469240/hands.js':'sha384-oHwoZ9HyKv5ark5VOH+XWdbNfmhYtptAOBuV8plz6mAfXvTA6d8fULuYllWouEK2'};const script=src=>new Promise((ok,no)=>{const s=document.createElement('script');if(SRI[src])s.integrity=SRI[src];s.src=src;s.crossOrigin='anonymous';s.onload=ok;s.onerror=()=>no(Error('script '+src));document.head.append(s)});
+async function grab(name){const[file,,type]=NAMES[name],r=await fetch(HAND+file);if(!r.ok)throw Error(file+' '+r.status);const parts=[],rd=r.body.getReader();for(;;){const{done,value}=await rd.read();if(done)break;parts.push(value);cam.got+=value.length}
+ if(file.endsWith('.json')){const s=atob(JSON.parse(await new Blob(parts).text()).b64),a=new Uint8Array(s.length);for(let i=0;i<s.length;i++)a[i]=s.charCodeAt(i);parts.splice(0,parts.length,a)}
+ const u=URL.createObjectURL(new Blob(parts,{type:type||'application/octet-stream'}));await fetch(u);urls[name]=u}
+const loadHands=()=>cam.loading??=(async()=>{cam.got=0;await Promise.all([script(HAND+'hands.js'),...Object.keys(NAMES).map(grab)]);
+ const h=new window.Hands({locateFile:f=>urls[f]||HAND+(NAMES[f]?.[0]||f)});h.setOptions({maxNumHands:1,modelComplexity:0,minDetectionConfidence:.6,minTrackingConfidence:.5});h.onResults(onHand);await h.initialize();cam.hands=h;cam.ok=true})().catch(e=>{cam.loading=null;throw e});
+async function openCam(){if(!navigator.mediaDevices?.getUserMedia)throw Object.assign(Error('none'),{name:'NotSupportedError'});
+ cam.stream=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:'user',width:{ideal:1280},height:{ideal:720},frameRate:{ideal:60}}});cam.v.srcObject=cam.stream;cam.v.hidden=false;await cam.v.play();cam.stream.getVideoTracks()[0].onended=()=>{if(G.on)leave('Camera vừa bị ngắt.')}}
+function closeCam(){cam.run++;cam.stream?.getTracks().forEach(t=>t.stop());cam.stream=null;cam.v.srcObject=null;cam.v.hidden=true;cam.lm=null;cam.seen=0}
+async function track(){const id=++cam.run,c=document.createElement('canvas');c.width=16;c.height=12;const x=c.getContext('2d',{willReadFrequently:true});let lt=-1,lb=0,err=0;
+ while(id===cam.run){const v=cam.v;if(!G.paused&&v.readyState>=2&&v.currentTime!==lt){lt=v.currentTime;try{await cam.hands.send({image:v});err=0}catch(e){console.warn(e);if(++err>20)return leave('Nhận diện bàn tay gặp lỗi trên máy này.')}
+   const n=performance.now();if(n-lb>1200){lb=n;x.drawImage(v,0,0,16,12);const d=x.getImageData(0,0,16,12).data;let s=0;for(let i=0;i<d.length;i+=4)s+=d[i]*.3+d[i+1]*.59+d[i+2]*.11;cam.dark=s/192<42}}
+  await new Promise(requestAnimationFrame)}}
+function onHand(r){const l=r.multiHandLandmarks?.[0],now=performance.now();if(!l){cam.lm=null;if(now-cam.seen>220)Ptr.up();return}
+ const v=cam.v,vw=v.videoWidth||4,vh=v.videoHeight||3,s=Math.max(W/vw,H/vh),P=i=>({x:W/2+(.5-l[i].x)*vw*s,y:H/2+(l[i].y-.5)*vh*s});
+ cam.seen=now;cam.lm=l;const w=P(0),m=P(9),th=P(4),ix=P(8),span=Math.hypot(w.x-m.x,w.y-m.y)||1;cam.size=span/(vh*s);
+ if(G.mode==='fruit')Ptr.move(ix.x,ix.y,now);else{const d=Math.hypot(th.x-ix.x,th.y-ix.y)/span,mx=(th.x+ix.x)/2,my=(th.y+ix.y)/2;Ptr.tips=[th,ix];Ptr.gap=d;Ptr.move(mx,my,now);if(!Ptr.shut&&d<.3){Ptr.shut=true;pinch(mx,my)}else if(Ptr.shut&&d>.46)Ptr.shut=false}}
+
+/* ---------- Con trỏ chung cho tay và cảm ứng ---------- */
+const Ptr={x:0,y:0,t:0,on:false,trail:[],tips:null,gap:1,shut:false,
+ up(){this.on=false;this.tips=null;this.shut=false},
+ move(x,y,t){const p=this.on?{x:this.x,y:this.y,t:this.t}:null;this.x=x;this.y=y;this.t=t;this.on=true;this.trail.push({x,y,t});if(p&&G.mode==='fruit')slash(p,this)}};
+const st=$('stage'),pxy=e=>{const r=st.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+let down=null;
+$('play').addEventListener('pointerdown',e=>{if(G.input!=='touch'||e.target.closest('button')||down!=null)return;down=e.pointerId;const[x,y]=pxy(e);Ptr.up();Ptr.trail=[];Ptr.move(x,y,e.timeStamp);if(G.mode==='bubble')pinch(x,y)});
+$('play').addEventListener('pointermove',e=>{if(e.pointerId!==down||G.input!=='touch')return;for(const c of e.getCoalescedEvents?.().length?e.getCoalescedEvents():[e]){const[x,y]=pxy(c);Ptr.move(x,y,c.timeStamp)}});
+for(const n of['pointerup','pointercancel'])addEventListener(n,e=>{if(e.pointerId===down){down=null;Ptr.up()}});
+
+/* ---------- Trò chơi ---------- */
+const G={on:false,paused:false,phase:'',pt:0,t:0,lt:0,items:[],halves:[],parts:[],pops:[],splats:[],shake:0,lock:0};
+let W=1,H=1,topY=140,ctx=st.getContext('2d'),scene=null,raf=0,lastMs=0;
+const to=p=>{G.phase=p;G.pt=0};
+function size(){dpr=Math.min(window.devicePixelRatio||1,2);W=$('play').clientWidth||1;H=$('play').clientHeight||1;st.width=Math.round(W*dpr);st.height=Math.round(H*dpr);topY=$('hud').getBoundingClientRect().bottom;scene=null;if(G.items.length)place()}
+const roG=new ResizeObserver(()=>{if(G.on)size()});roG.observe($('play'));
+
+function mathQ(){const k=ri(0,3);let a,b,q,r;if(k===0){a=ri(12,79);b=ri(8,59);q=`${a} + ${b}`;r=a+b}else if(k===1){a=ri(31,99);b=ri(6,a-5);q=`${a} − ${b}`;r=a-b}else if(k===2){a=ri(3,12);b=ri(3,9);q=`${a} × ${b}`;r=a*b}else{b=ri(3,9);r=ri(3,12);q=`${b*r} : ${b}`}
+ const near=shuf(k===2?[r+a,r-a,r+b,r-b,r+1,r-2]:[r+1,r-1,r+2,r-2,r+10,r-10]).filter(v=>v>0&&v!==r);return[`${q} = ?`,...[r,...new Set(near)].slice(0,4).map(String)]}
+function makeQs(){if(sel.pack==='math'){const m=new Map();while(m.size<sel.n){const q=mathQ();m.set(q[0],q)}return[...m.values()]}return shuf(PACKS[sel.pack].q).slice(0,sel.n)}
+
+async function start(input){wakeAC();Object.assign(G,{on:true,paused:false,input,mode:sel.mode,name:who(),key:boardKey(),sec:sel.sec,qs:makeQs(),i:-1,score:0,log:[],items:[],halves:[],parts:[],pops:[],splats:[],t:0,lt:0,shake:0,lock:0,handT:0,cnt:0,tipT:0});
+ $('home').hidden=true;artOn=false;$('play').hidden=false;$('score').textContent='0';$('num').textContent='';$('timeN').textContent='';$('timeBar').style.transform='';$('time').classList.remove('low');$('hud').classList.add('pre');$('card').hidden=true;$('ans').hidden=true;tip('');Ptr.up();Ptr.trail=[];size();to('wait');
+ cancelAnimationFrame(raf);lastMs=performance.now();raf=requestAnimationFrame(frame);
+ if(input==='cam'){const id=cam.run;try{await loadHands()}catch(e){console.warn(e);if(G.on)leave('Không tải được bộ nhận diện bàn tay. Kiểm tra mạng rồi thử lại, hoặc chơi bằng cảm ứng.');return}if(G.on&&G.input==='cam'&&id===cam.run)track()}}
+function leave(msg){G.on=false;cancelAnimationFrame(raf);closeCam();for(const d of['rest','end'])$(d).open&&$(d).close();$('play').hidden=true;$('home').hidden=false;showBest();if(msg)openHow(sel.mode,msg);wakeArt()}
+
+function nextQ(){G.i++;if(G.i>=G.qs.length)return finish();const q=G.qs[G.i];G.items=[];$('hud').classList.remove('pre');$('card').hidden=false;$('q').textContent=q[0];$('ans').hidden=true;$('num').textContent=`Câu ${G.i+1}/${G.qs.length}`;$('timeN').textContent=G.sec;$('timeBar').style.transform='scaleX(1)';$('time').classList.remove('low');topY=$('hud').getBoundingClientRect().bottom;G.tick=4;to('read')}
+function spawn(){const q=G.qs[G.i],kinds=shuf(KINDS);G.lt=0;G.items=shuf(q.slice(1).map((t,i)=>({t,ok:i===0}))).map((o,i)=>({...o,i,kind:kinds[i],seed:rnd(0,TAU),dead:false,fade:1,x:-999,y:-999,s:1}));place()}
+function wrap(t,maxW,maxH,s0){const words=t.split(/\s+/);for(let s=s0;s>=11;s-=1){ctx.font=`800 ${s}px ${FONT}`;const L=[];let l='';for(const w of words){const n=l?l+' '+w:w;if(ctx.measureText(n).width<=maxW||!l)l=n;else{L.push(l);l=w}}L.push(l);const wd=Math.max(...L.map(a=>ctx.measureText(a).width));if((wd<=maxW&&L.length*s*1.2<=maxH)||s<12)return{s,L,w:wd,h:L.length*s*1.2}}}
+function place(){const n=G.items.length,area=H-topY,wide=W>area*1.15;
+ if(G.mode==='fruit'){const R=clamp(Math.min(W/(n*2.15),area/5.2),42,100),lw=Math.min(R*2.7,W*.42),pad=Math.max(R,lw/2)+10,T=G.sec>=15?5.6:G.sec>=10?4.8:4;
+  G.items.forEach((it,i)=>{Object.assign(it,{R,lane:n>1?lerp(pad,W-pad,i/(n-1)):W/2,T,delay:wide?i*.22:(i%2)*T*.46+(i>>1)*.24,apex:topY+R*1.25+(i*37%5)/5*area*.12,tx:wrap(it.t,lw-22,R*1.1,clamp(R*.46,18,40))})})}
+ else{const cols=wide?n:2,rows=Math.ceil(n/cols),cw=W/cols,ch=area/rows,R=clamp(Math.min(cw/2.35,ch/2.5),46,128);
+  G.items.forEach((it,i)=>{const c=i%cols,r=Math.floor(i/cols),last=n%cols&&r===rows-1;Object.assign(it,{R,bx:last?W/2:cw*(c+.5),by:topY+ch*(r+.5)+(wide?(c%2?.13:-.13)*area:0),ax:Math.max(0,cw/2-R-4),ay:Math.max(0,Math.min(ch/2-R-6,wide?area*.16:99)),tx:wrap(it.t,R*1.5,R*1.15,clamp(R*.42,18,44))})})}}
+function moveItems(dt){const live=G.phase==='live',spd=G.sec>=15?.7:G.sec>=10?1:1.4;for(const it of G.items){if(it.dead)continue;
+  if(G.phase==='reveal'&&!it.ok){it.fade=Math.max(0,it.fade-dt*4);if(!it.fade)it.dead=true}
+  if(G.phase==='reveal'&&it.ok){const k=1-Math.pow(.002,dt);if(it.y>H){it.y=H;it.x=it.lane??it.x}it.x=lerp(it.x,W/2,k);it.y=lerp(it.y,(topY+H)/2,k);it.s=lerp(it.s,1.25,k);continue}
+  if(!live&&G.phase!=='reveal')continue;
+  if(G.mode==='fruit'){const u=G.lt-it.delay;if(u<0){it.y=H*2;continue}const v=(u%it.T)/(it.T*.92),b=H+it.R*1.5;it.y=v>1?H*2:b+(it.apex-b)*4*v*(1-v);it.x=it.lane+Math.sin(it.seed)*it.R*.25*(v-.5);it.rot=Math.sin(G.lt*1.3+it.seed)*.35}
+  else{const a=G.lt*spd;it.s=clamp(G.lt*4-it.i*.35,0,1);it.x=it.bx+Math.sin(a*.8+it.seed)*it.ax*.9;it.y=it.by+Math.cos(a*.65+it.seed*1.7)*it.ay*.9}}}
+
+function slash(a,b){if(G.phase!=='live'||G.paused)return;const dt=Math.max(.001,(b.t-a.t)/1000);if(dt>.25)return;const dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy);if(d/dt<Math.min(W,H)*(G.input==='cam'?.85:.7))return;
+ G.items.filter(i=>!i.dead).map(it=>{const u=clamp(((it.x-a.x)*dx+(it.y-a.y)*dy)/(d*d||1),0,1);return{it,u,g:Math.hypot(a.x+dx*u-it.x,a.y+dy*u-it.y)}}).filter(h=>h.g<h.it.R*.92).sort((p,q)=>p.u-q.u).forEach(h=>hit(h.it,Math.atan2(dy,dx)))}
+function pinch(x,y){if(G.phase!=='live'||G.paused)return;const h=G.items.filter(i=>!i.dead).map(it=>({it,d:Math.hypot(x-it.x,y-it.y)})).filter(h=>h.d<h.it.R*1.12).sort((a,b)=>a.d-b.d)[0];if(h)hit(h.it,0);else for(let i=0;i<5;i++)G.parts.push({x,y,vx:rnd(-90,90),vy:rnd(-90,90),r:3,c:'#fff',l:.3,g:0})}
+function hit(it,ang){if(G.phase!=='live'||it.dead||G.t<G.lock)return;it.dead=true;const left=clamp(1-G.pt/G.sec,0,1),q=G.qs[G.i];
+ if(G.mode==='fruit'){swish();if(Math.abs(ang)>PI/2)ang-=Math.sign(ang)*PI;const n=[Math.sin(ang),-Math.cos(ang)];for(const s of[-1,1])G.halves.push({k:it.kind,R:it.R,x:it.x,y:it.y,ang,side:s,vx:-s*n[0]*170,vy:-s*n[1]*150-120,rot:0,w:s*rnd(1,2.2),l:1.6});
+  const c=FRUIT[it.kind].juice;G.splats.push({x:it.x,y:it.y,R:it.R,c,l:1,seed:rnd(0,9)});for(let i=0;i<20;i++){const a=rnd(0,TAU),v=rnd(80,460);G.parts.push({x:it.x,y:it.y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-100,r:rnd(2,it.R*.13),c,l:rnd(.4,.9),g:900})}}
+ else{SFX.pop();for(let i=0;i<22;i++){const a=i/22*TAU,v=rnd(120,330);G.parts.push({x:it.x+Math.cos(a)*it.R*.9,y:it.y+Math.sin(a)*it.R*.9,vx:Math.cos(a)*v,vy:Math.sin(a)*v,r:rnd(2,7),c:i%4?'#fff':'#ff8fc4',l:rnd(.25,.55),g:260})}}
+ if(it.ok){const p=100+Math.round(100*left);G.score+=p;G.log[G.i]={ok:true,t:G.pt};pop(it.x,it.y,'+'+p,PINK);SFX.good();answer(true);to('reveal')}
+ else{G.score=Math.max(0,G.score-50);G.lock=G.t+.35;G.shake=.3;pop(it.x,it.y,'−50',INK);SFX.bad()}
+ $('score').textContent=nf(G.score)}
+const pop=(x,y,t,c)=>G.pops.push({x:clamp(x,60,W-60),y:Math.max(y,topY+40),t,c,l:1.1});
+const answer=ok=>{$('ans').textContent=(ok?'Đúng rồi: ':'Hết giờ. Đáp án: ')+G.qs[G.i][1];$('ans').hidden=false};
+const tip=t=>{if($('tip').textContent!==t)$('tip').textContent=t;$('tip').hidden=!t};
+function tips(dt){if(G.input!=='cam'||!cam.ok)return tip('');const now=performance.now(),gone=now-cam.seen;let t='';if(cam.dark)t='Hơi tối, bật thêm đèn để camera nhìn rõ tay';else if(gone>900)t=G.phase==='wait'?'':'Không thấy tay, đưa tay vào khung hình';else if(cam.size>.36)t='Tay hơi gần, lùi ra một chút';else if(cam.size<.07)t='Tay hơi xa, lại gần một chút';
+ if(t!==G.tipW){G.tipW=t;G.tipT=0}G.tipT+=dt;if(!t)tip('');else if(G.tipT>.7)tip(t)}
+function mid(t,num,load){$('mid').hidden=t==null;if(t==null)return;$('midT').textContent=t;$('mid').classList.toggle('num',!!num);$('load').hidden=!load}
+
+function step(dt){G.t+=dt;G.pt+=dt;if(G.phase==='live'||G.phase==='reveal')G.lt+=dt;tips(dt);
+ switch(G.phase){
+ case'wait':if(G.input==='touch'){to('count');break}if(!cam.ok){mid('Đang chuẩn bị',0,1);const g=Math.min(cam.got,TOTAL)/1e6,T=TOTAL/1e6,f=n=>n.toFixed(1).replace('.',',');$('loadT').textContent=cam.got<TOTAL?`Tải bộ nhận diện bàn tay: ${f(g)} / ${f(T)} MB`:'Đang khởi động bộ nhận diện';$('loadB').style.width=g/T*100+'%'}
+  else{mid('Giơ tay lên trước màn hình');G.handT=performance.now()-cam.seen<300?G.handT+dt:0;if(G.handT>.6)to('count')}break;
+ case'count':{const n=3-Math.floor(G.pt/.7);if(n<1){mid(null);nextQ()}else{if(n!==G.cnt){G.cnt=n;SFX.beep()}mid(n,1)}break}
+ case'read':if(G.pt>.9){spawn();to('live')}break;
+ case'live':{const l=G.sec-G.pt,c=Math.max(0,Math.ceil(l));$('timeBar').style.transform=`scaleX(${clamp(l/G.sec,0,1)})`;$('timeN').textContent=c;$('time').classList.toggle('low',l<3);if(l<3&&c<G.tick&&c>0){G.tick=c;SFX.tick()}if(l<=0){G.log[G.i]={ok:false};SFX.bad();answer(false);to('reveal')}break}
+ case'reveal':if(G.pt>1.7)nextQ();break}
+ if(!G.on)return;moveItems(dt);
+ for(const p of G.parts){p.l-=dt;p.vy+=p.g*dt;p.x+=p.vx*dt;p.y+=p.vy*dt}for(const h of G.halves){h.l-=dt;h.vy+=900*dt;h.x+=h.vx*dt;h.y+=h.vy*dt;h.rot+=h.w*dt}for(const p of G.pops){p.l-=dt;p.y-=60*dt}for(const s of G.splats)s.l-=dt*.8;
+ for(const k of['parts','halves','pops','splats'])G[k]=G[k].filter(o=>o.l>0);G.shake=Math.max(0,G.shake-dt)}
+
+function makeScene(){const c=document.createElement('canvas');c.width=st.width;c.height=st.height;const x=c.getContext('2d');x.scale(dpr,dpr);
+ const hill=(y,a,f,k,col)=>{x.fillStyle=col;x.beginPath();x.moveTo(0,H);for(let i=0;i<=W+8;i+=8)x.lineTo(i,y+Math.sin(i/W*f+k)*a);x.lineTo(W,H);x.fill()};
+ const cloud=(a,b,s)=>{for(const[p,q,r]of[[-1,.1,.5],[-.35,-.25,.7],[.4,-.12,.6],[1,.12,.42]])disc(x,a+p*s,b+q*s,r*s,'#fff');x.fillStyle='#fff';x.fillRect(a-s,b,s*2,s*.55)};
+ const g=x.createLinearGradient(0,0,0,H);if(G.mode==='fruit'){g.addColorStop(0,'#6fcbd8');g.addColorStop(1,'#d9f3e3')}else{g.addColorStop(0,'#149fb6');g.addColorStop(1,'#7fe0e6')}x.fillStyle=g;x.fillRect(0,0,W,H);const m=Math.min(W,H);
+ if(G.mode==='fruit'){disc(x,W*.82,H*.34,m*.13,'#ffe27a');x.globalAlpha=.85;cloud(W*.2,H*.4,m*.09);cloud(W*.62,H*.52,m*.06);x.globalAlpha=1;hill(H*.7,H*.03,7,1,'#b4dfb5');hill(H*.79,H*.03,5,3,'#7fc47c');for(let i=0;i<9;i++){const a=W*(i+.5)/9,b=H*.8+Math.sin(a/W*5+3)*H*.03,s=m*.055;x.fillStyle='#6a4630';x.fillRect(a-s*.12,b-s*.5,s*.24,s);disc(x,a,b-s*1.1,s*.85,'#4a9c50');disc(x,a-s*.25,b-s*1.3,s*.5,'#68b562');for(const[p,q]of[[-.3,-1],[.35,-1.3],[.2,-.75]])disc(x,a+p*s,b+q*s,s*.12,'#ff7a2b')}hill(H*.9,H*.02,6,0,'#3f8f4a')}
+ else{x.globalAlpha=.16;x.fillStyle='#fff';for(let i=0;i<4;i++){const a=W*(.05+i*.27);x.beginPath();x.moveTo(a,0);x.lineTo(a+W*.09,0);x.lineTo(a-W*.08,H);x.lineTo(a-W*.26,H);x.fill()}x.globalAlpha=.3;for(let i=0;i<16;i++){const r=m*(.012+(i%4)*.01);x.strokeStyle='#fff';x.lineWidth=2;x.beginPath();x.arc((i*.618%1)*W,(i*.37%1)*H,r,0,TAU);x.stroke()}x.globalAlpha=1;hill(H*.93,H*.02,6,1,'#0c8aa0')}return c}
+function label(it,x){const{L,s,w,h}=it.tx;if(G.mode==='fruit'){const bw=w+22,bh=h+12;x.fillStyle='rgba(46,10,32,.25)';x.beginPath();x.roundRect(-bw/2,-bh/2+4,bw,bh,12);x.fill();x.fillStyle='#fff';x.beginPath();x.roundRect(-bw/2,-bh/2,bw,bh,12);x.fill()}
+ x.fillStyle=INK;x.font=`800 ${s}px ${FONT}`;x.textAlign='center';x.textBaseline='middle';L.forEach((l,i)=>x.fillText(l,0,(i-(L.length-1)/2)*s*1.2+s*.04))}
+function render(){const x=ctx;x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,W,H);if(G.input==='touch'){scene??=makeScene();x.drawImage(scene,0,0,W,H)}else{x.fillStyle='rgba(46,10,32,.18)';x.fillRect(0,0,W,H)}
+ if(G.shake&&!calm.matches)x.translate(Math.sin(G.t*70)*G.shake*22,0);
+ for(const s of G.splats){x.globalAlpha=clamp(s.l,0,1)*.7;for(let i=0;i<7;i++){const a=i*.9+s.seed,d=i?s.R*(.55+(i%3)*.32):0;disc(x,s.x+Math.cos(a)*d,s.y+Math.sin(a)*d,s.R*(i?.34-(i%3)*.08:.62),s.c)}}x.globalAlpha=1;
+ for(const h of G.halves){x.globalAlpha=clamp(h.l*2,0,1);at(x,h.x,h.y,h.rot,()=>half(x,h.k,h.R,h.ang,h.side))}x.globalAlpha=1;
+ for(const it of G.items){if(it.dead||it.y>H+it.R*2||it.x<-900)continue;x.save();x.globalAlpha=it.fade;x.translate(it.x,it.y);x.scale(it.s,it.s);if(G.phase==='reveal'&&it.ok){disc(x,0,0,it.R*1.2,'rgba(255,194,28,.75)')}
+  if(G.mode==='fruit'){x.save();x.rotate(it.rot||0);put(x,spr(it.kind,'out',it.R),it.R);x.restore()}else put(x,spr('bubble','',it.R),it.R);label(it,x);x.restore()}
+ for(const p of G.parts){x.globalAlpha=clamp(p.l*3,0,1);disc(x,p.x,p.y,p.r,p.c)}x.globalAlpha=1;
+ const now=performance.now();Ptr.trail=Ptr.trail.filter(p=>now-p.t<190).slice(-40);const k=clamp(Math.min(W,H)*.03,12,26);
+ if(G.mode==='fruit'){blade(x,Ptr.trail,k*1.7,PINK);blade(x,Ptr.trail,k,'#fff');if(Ptr.on&&G.input==='cam'){disc(x,Ptr.x,Ptr.y,k*.75,PINK);disc(x,Ptr.x,Ptr.y,k*.45,'#fff')}}
+ else if(Ptr.on&&Ptr.tips){const[a,b]=Ptr.tips;x.strokeStyle='#fff';x.lineWidth=k*.3;x.lineCap='round';x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke();for(const q of Ptr.tips){disc(x,q.x,q.y,k*.75,PINK);disc(x,q.x,q.y,k*.45,'#fff')}x.strokeStyle=Ptr.shut?PINK:'#fff';x.lineWidth=k*.28;x.beginPath();x.arc(Ptr.x,Ptr.y,k*(1.1+clamp(Ptr.gap,0,1.2)*1.6),0,TAU);x.stroke()}
+ for(const p of G.pops){x.globalAlpha=clamp(p.l*2,0,1);x.font=`400 ${clamp(W*.07,34,64)}px "Dela Gothic One",${FONT}`;x.textAlign='center';x.textBaseline='middle';x.lineJoin='round';x.lineWidth=10;x.strokeStyle='#fff';x.strokeText(p.t,p.x,p.y);x.fillStyle=p.c;x.fillText(p.t,p.x,p.y)}x.globalAlpha=1}
+function frame(ms){if(!G.on)return;raf=requestAnimationFrame(frame);const dt=clamp((ms-lastMs)/1000,0,.25);lastMs=ms;if(G.paused)return;step(dt);if(G.on&&G.phase!=='over')render()}
+
+function finish(){to('over');G.on=false;cancelAnimationFrame(raf);closeCam();tip('');SFX.end();const ok=G.log.filter(l=>l.ok);
+ $('endH').textContent='Điểm của '+G.name;$('endS').textContent=nf(G.score);$('endD').textContent=`Đúng ${ok.length}/${G.qs.length} câu`+(ok.length?`, trung bình ${(ok.reduce((s,l)=>s+l.t,0)/ok.length).toFixed(1).replace('.',',')} giây mỗi câu`:'');
+ $('log').replaceChildren(...G.qs.map((q,i)=>{const li=document.createElement('li'),d=document.createElement('div'),b=document.createElement('b'),y=G.log[i]?.ok;li.innerHTML=y?'<svg viewBox="0 0 24 24" role="img" aria-label="Đúng" stroke="#2c9a4b"><path d="M4 13l5 5L20 6"/></svg>':'<svg viewBox="0 0 24 24" role="img" aria-label="Hết giờ" stroke="#e0245e"><path d="M6 6l12 12M18 6L6 18"/></svg>';b.textContent=q[1];d.append(q[0],b);li.append(d);return li}));$('end').showModal();$('end').querySelector('.body').scrollTop=0;
+window.__ketThuc&&window.__ketThuc({d:Math.round(G.score),dung:ok.length,tong:G.qs.length});submit({n:G.name,p:PID,m:G.mode,k:G.key,s:G.score,o:ok.length,q:G.qs.length,t:ok.length?+(ok.reduce((s,l)=>s+l.t,0)/ok.length).toFixed(2):0,u:hash(PID+Date.now()+Math.random())})}
+async function submit(r){const e=$('endR');e.textContent=EX.on?'Đang gửi điểm':'';try{await saveScore(r)}catch(x){console.warn(x);const b=document.createElement('button');b.type='button';b.textContent='Gửi lại';b.onclick=()=>submit(r);e.textContent='Chưa gửi được điểm.';e.append(b);return}
+ const R=ranks(r.m,r.k),i=R.findIndex(o=>pkey(o)===pkey(r));if(i<0)e.textContent='Đã ghi điểm';else e.textContent=`Hạng ${i+1} trong ${R.length} người`+(R[i].s>r.s?`, điểm cao nhất của bạn là ${nf(R[i].s)}`:'');drawBoard()}
+
+/* ---------- Nút bấm ---------- */
+function openHow(m,msg){sel.mode=m;store.set('sel',sel);$('howDo').textContent=m==='fruit'?'Vung ngón trỏ thật nhanh qua quả mang đáp án đúng. Đưa tay chậm thì không tính là chém.':'Đưa ngón cái và ngón trỏ vào bong bóng mang đáp án đúng rồi chụm lại.';if(EX.on&&!EX.cfg)msg=EX.err||'Đang tải đề thi, chờ một chút.';$('note').hidden=!msg;$('note').textContent=msg||'';$('byCam').disabled=$('byTouch').disabled=EX.on&&!EX.cfg;$('byCam').textContent='Bật camera và chơi';if(!$('how').open)$('how').showModal();if(msg)$('note').scrollIntoView({block:'nearest'});wakeArt()}
+const ready=()=>{if(!EX.on&&sel.pack==='mine'&&!PACKS.mine.q.length){openEditor();return false}return true};
+$('goFruit').onclick=()=>ready()&&openHow('fruit');$('goBubble').onclick=()=>ready()&&openHow('bubble');
+$('how').onclick=e=>{if(e.target===$('how'))$('how').close()};$('how').onclose=()=>{if(!G.on)wakeArt()};
+const WHY={NotAllowedError:'Camera chưa được bật. Nếu bạn đang mở trong ứng dụng Claude, hãy mở trang này bằng Chrome hoặc Safari. Bạn vẫn chơi được ngay bằng cảm ứng.',NotFoundError:'Máy này không có camera. Bạn vẫn chơi được bằng cảm ứng hoặc chuột.',NotReadableError:'Camera đang được ứng dụng khác dùng. Tắt ứng dụng đó rồi thử lại.'};
+async function goCam(){if($('how').open&&needName())return;wakeAC();const b=$('byCam');b.disabled=true;b.textContent='Đang mở camera';store.set('pend',{t:Date.now(),m:sel.mode});try{await openCam();store.set('pend',null);$('how').close();$('end').open&&$('end').close();start('cam')}catch(e){console.warn(e);closeCam();$('end').open&&$('end').close();if($('home').hidden)leave(WHY[e.name]||WHY.NotAllowedError);else openHow(sel.mode,WHY[e.name]||WHY.NotAllowedError)}}
+$('byCam').onclick=goCam;$('byTouch').onclick=()=>{if(needName())return;G.on=true;$('how').close();start('touch')};
+const pause=()=>{if(!G.on||G.paused)return;G.paused=true;$('rest').showModal()},resume=()=>{if(!G.paused)return;G.paused=false;lastMs=performance.now();Ptr.up()};
+$('pause').onclick=pause;$('resume').onclick=()=>$('rest').close();$('rest').onclose=resume;$('quit').onclick=()=>leave();
+$('again0').onclick=()=>{const i=G.input;$('rest').close();G.on=false;cancelAnimationFrame(raf);if(i==='cam'){cam.run++}start(i)};
+$('again').onclick=()=>{if(G.input==='cam')goCam();else{$('end').close();start('touch')}};$('toHome').onclick=()=>leave();$('nextP').onclick=()=>{leave();$('who').value='';store.set('who','');openHow(G.mode);$('who').focus()};$('end').addEventListener('cancel',e=>{e.preventDefault();leave()});
+addEventListener('keydown',e=>{if(G.on&&!G.paused&&(e.key==='Escape'||e.key===' ')&&!e.target.closest?.('button')){e.preventDefault();pause()}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()});
+
+useMine(mineText);if(EX.on){PACKS.mine.q=[];loadExam()}
+const roA=new ResizeObserver(()=>{if(calm.matches&&!$('home').hidden)wakeArt()});roA.observe($('home'));
+wakeArt();
+{const p=store.get('pend',null);store.set('pend',null);if(p&&Date.now()-p.t<120000)openHow(p.m,'Nếu bạn vừa cho phép camera, bấm "Bật camera và chơi" lần nữa để bắt đầu.')}
+}
+</script>
+<script type="text/x-run">(function(){
+var DE=window.__DE;if(!DE||!DE.id)return;
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function call(fn,a){return new Promise(function(ok,no){var g=window.google&&google.script&&google.script.run;
+ if(g){var r=google.script.run.withSuccessHandler(ok).withFailureHandler(no);r[fn].apply(r,a);return}
+ if(!window.__W){no(new Error("Không kết nối được web của thầy cô."));return}
+ var q=fn==="bxhTC"?"api=bxh&id="+encodeURIComponent(a[0]):"api=diem&id="+encodeURIComponent(a[0])+["ten","lop","d","dung","tong"].map(function(k){return"&"+k+"="+encodeURIComponent(a[1][k]==null?"":a[1][k])}).join("");
+ fetch(window.__W+"?"+q).then(function(r){return r.json()}).then(function(o){o&&o.loi?no(new Error(o.loi)):ok(o)},no)})}
+function msg(e){return String(e&&e.message||e||"Lỗi").replace(/^Exception:\s*/,"")}
+var me={};try{me=JSON.parse(localStorage.getItem("bxh-me")||"{}")||{}}catch(e){}
+var D=el("dialog");D.id="bxhD";D.innerHTML='<div class="bh"><h2></h2><button type="button">Đóng</button></div><div class="bb"><div class="top"></div><div class="m"></div><div class="tb"></div></div>';
+var B=el("button",null,"Bảng xếp hạng");B.id="bxhB";B.type="button";
+function add(){if(!document.body)return setTimeout(add,50);document.body.append(D,B)}add();
+D.querySelector("h2").textContent="Bảng xếp hạng: "+(DE.ti||"");
+function open(){if(D.open)return;try{D.showModal()}catch(e){D.setAttribute("open","")}}
+function shut(){try{D.close()}catch(e){}D.removeAttribute("open")}
+D.querySelector(".bh button").onclick=shut;D.addEventListener("click",function(e){if(e.target===D)shut()});
+var M=D.querySelector(".m");function say(t,bad){M.textContent=t||"";M.className="m"+(bad?" e":"")}
+function table(o,mine){var tb=D.querySelector(".tb");tb.innerHTML="";var L=(o&&o.L)||[];
+ if(!L.length){tb.append(el("p",null,"Chưa có ai lưu điểm. Em hãy là người đầu tiên!"));return}
+ var t=el("table");t.innerHTML='<thead><tr><th>Hạng</th><th>Họ và tên</th><th>Lớp</th><th class="r">Điểm</th><th class="r">Đúng</th></tr></thead><tbody></tbody>';
+ L.forEach(function(x,i){var r=el("tr");if(mine&&mine.indexOf((x.ten+"|"+x.lop).toLowerCase())>=0)r.className="me";
+  var k=el("td");k.append(el("span","k",String(i+1)));r.append(k,el("td",null,x.ten),el("td",null,x.lop),el("td","r",String(x.d)),el("td","r",x.tong?x.dung+"/"+x.tong:""));t.tBodies[0].append(r)});
+ tb.append(t)}
+function load(mine){D.querySelector(".tb").textContent="Đang tải bảng xếp hạng…";call("bxhTC",[DE.id]).then(function(o){table(o,mine)},function(e){D.querySelector(".tb").textContent="";say("Chưa tải được bảng xếp hạng: "+msg(e),true)})}
+B.onclick=function(){D.querySelector(".top").innerHTML="";say("");open();load(me.ten?[(me.ten+"|"+String(me.lop||"").toUpperCase()).toLowerCase()]:null)};
+window.__ketThuc=function(r){if(!r||r.xem)return;setTimeout(function(){
+ var top=D.querySelector(".top");top.innerHTML="";say("");
+ var doi=r.doi&&r.doi.length?r.doi:null;
+ var sc=el("p","sc");if(doi){sc.textContent="Kết quả: "+doi.map(function(x){return x[0]+" "+x[1]+" điểm"}).join(", ")+"."}else{sc.append("Em được ");sc.append(el("b",null,String(r.d)));sc.append(" điểm"+(r.tong?", đúng "+r.dung+"/"+r.tong+" câu.":"."))}
+ top.append(sc);
+ var f=el("div","f"),ins=[];
+ (doi||[[me.ten||"",r.d]]).forEach(function(x,i){var lb=el("label","n",doi?"Tên đội "+(i+1):"Họ và tên");var inp=el("input");inp.maxLength=40;inp.value=doi?x[0]:(me.ten||"");inp.autocomplete="name";lb.append(inp);f.append(lb);ins.push(inp)});
+ var ll=el("label","l","Lớp"),li=el("input");li.maxLength=12;li.value=me.lop||"";li.placeholder="11A1";ll.append(li);f.append(ll);
+ var go=el("button","go",doi?"Lưu điểm hai đội":"Lưu điểm");go.type="button";f.append(go);top.append(f);
+ go.onclick=function(){var lop=li.value.trim();if(ins.some(function(x){return!x.value.trim()})){say(doi?"Em nhập tên hai đội.":"Em nhập họ và tên trước khi lưu.",true);return}if(!lop){say("Em nhập lớp trước khi lưu.",true);return}
+  if(!doi){me={ten:ins[0].value.trim(),lop:lop};try{localStorage.setItem("bxh-me",JSON.stringify(me))}catch(e){}}
+  go.disabled=true;say("Đang lưu điểm…");
+  var ds=doi?doi.map(function(x,i){return{ten:ins[i].value.trim(),lop:lop,d:x[1],dung:0,tong:0}}):[{ten:ins[0].value.trim(),lop:lop,d:r.d,dung:r.dung,tong:r.tong}];
+  var mine=ds.map(function(x){return(x.ten+"|"+lop.toUpperCase()).toLowerCase()}),last=null;
+  ds.reduce(function(p,x){return p.then(function(){return call("luuDiemTC",[DE.id,x]).then(function(o){last=o})})},Promise.resolve()).then(function(){f.remove();
+   say(doi?"Đã lưu điểm hai đội.":(last.cao?"Đã lưu điểm. ":"Điểm cao nhất của em vẫn là "+last.best+". ")+"Em xếp hạng "+last.hang+" trong "+last.tongNguoi+" bạn.");table(last,mine)},
+   function(e){go.disabled=false;say("Chưa lưu được điểm: "+msg(e),true)})};
+ open();load(me.ten?[(me.ten+"|"+String(me.lop||"").toUpperCase()).toLowerCase()]:null)},1200)};
+})();</script><script>window.__DEP.then(function(){document.querySelectorAll('script[type="text/x-run"]').forEach(function(s){var n=document.createElement("script");n.textContent=s.textContent;s.replaceWith(n)});if(document.readyState==="complete")window.dispatchEvent(new Event("load"))});</script></body>
+</html>
